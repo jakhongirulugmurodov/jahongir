@@ -2475,9 +2475,9 @@
   "kunlik": {
     "rejim": "jadval",
     "zaxira": 0,
-    "kuniga": 1,
-    "kun": "2026-11-28",
+    "kuniga": 0,
+    "kun": "2026-11-29",
     "oldingi": 1,
-    "yangilandi": "2026-11-28T23:59+05:00"
+    "yangilandi": "2026-11-29T00:00+05:00"
   }
 }
