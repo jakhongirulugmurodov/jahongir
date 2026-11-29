@@ -9,7 +9,7 @@ import json, os, re, sys, urllib.request, urllib.parse, urllib.error
 from datetime import datetime, timezone, timedelta
 TZ = timezone(timedelta(hours=5)); Q = "content/yt-queue.json"; R = "content/reels-queue.json"
 BOSH = datetime(2026, 11, 27, tzinfo=TZ)  # shu kundan keyin Instagram'ga chiqqanlar (eskilari alohida qaror bilan)
-MAKS_KUN = 6
+MAKS_KUN = 1  # 29-11: Jahongir — "YouTube'ga kuniga 1 tadan video chiqsin" (avval 6 edi)
 CID, CS, RT = (os.environ.get(k, "").strip() for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
 if not (CID and CS and RT) or not os.path.exists(R): sys.exit(0)
 if os.path.exists("content/yt-pauza"): print("yt: pauza"); sys.exit(0)
@@ -31,7 +31,8 @@ def tanla():
     if yangi: return sorted(yangi, key=vaqt)[0]
     # 2) Eskilar (27-11, Jahongir: "eskilarini ham yukla") — Instagram'da eng ko'p ko'rilganidan boshlab,
     #    08:00–23:00 oralig'ida, kamida 2 soat oraliq bilan; bugungi yangi reels uchun 1 o'rin qoladi
-    if not (8 <= now.hour < 23) or len(bugun) >= MAKS_KUN - 1: return None
+    # 29-11: kuniga 1 ta — kunlik o'rin avval o'sha kungi yangi reels'ga (Instagram 20:30); yangi bo'lmasa 20:45 dan eski video
+    if not (now.hour * 60 + now.minute >= 20 * 60 + 45 and now.hour < 23): return None
     oxirgi = max([T(v["vaqt"]) for v in yq["chiqdi"].values() if v.get("ok")] or [now - timedelta(days=1)])
     if now - oxirgi < timedelta(hours=2): return None
     R = (json.load(open("content/reels-stats.json")).get("reels", {}) if os.path.exists("content/reels-stats.json") else {})
