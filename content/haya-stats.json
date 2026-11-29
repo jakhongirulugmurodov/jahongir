@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-11-29T14:53+00:00",
+  "yangilandi": "2026-11-29T15:53+00:00",
   "akkaunt": "haya.perfum",
   "obunachi": 80,
   "postlar": 7,
@@ -8,7 +8,7 @@
       "fayl": "haya1.mp4",
       "vaqt": "2026-11-23T17:04+05:00",
       "views": 2823,
-      "reach": 1982,
+      "reach": 1985,
       "likes": 106,
       "comments": 25,
       "saved": 11,
@@ -18,7 +18,7 @@
       "fayl": "haya2.mp4",
       "vaqt": "2026-11-24T17:02+05:00",
       "views": 2020,
-      "reach": 1464,
+      "reach": 1466,
       "likes": 102,
       "comments": 43,
       "saved": 7,
@@ -27,8 +27,8 @@
     "18378681793212157": {
       "fayl": "haya3.mp4",
       "vaqt": "2026-11-25T17:03+05:00",
-      "views": 1573,
-      "reach": 1180,
+      "views": 1574,
+      "reach": 1184,
       "likes": 76,
       "comments": 23,
       "saved": 7,
@@ -37,8 +37,8 @@
     "18362689510221847": {
       "fayl": "haya4.mp4",
       "vaqt": "2026-11-26T17:03+05:00",
-      "views": 1684,
-      "reach": 1284,
+      "views": 1685,
+      "reach": 1286,
       "likes": 86,
       "comments": 75,
       "saved": 5,
@@ -47,8 +47,8 @@
     "18119155724039363": {
       "fayl": "haya5.mp4",
       "vaqt": "2026-11-27T17:02+05:00",
-      "views": 1583,
-      "reach": 1223,
+      "views": 1585,
+      "reach": 1227,
       "likes": 60,
       "comments": 42,
       "saved": 1,
@@ -57,8 +57,8 @@
     "18133441027868773": {
       "fayl": "haya6.mp4",
       "vaqt": "2026-11-28T17:00+05:00",
-      "views": 1827,
-      "reach": 1335,
+      "views": 1831,
+      "reach": 1339,
       "likes": 78,
       "comments": 76,
       "saved": 7,
@@ -67,10 +67,10 @@
     "18107855696014353": {
       "fayl": "haya7.mp4",
       "vaqt": "2026-11-29T17:01+05:00",
-      "views": 685,
-      "reach": 430,
-      "likes": 45,
-      "comments": 42,
+      "views": 856,
+      "reach": 607,
+      "likes": 49,
+      "comments": 46,
       "saved": 5,
       "shares": 78
     }
@@ -114,7 +114,7 @@
     {
       "kun": "2026-11-29",
       "obunachi": 80,
-      "korish": 12195
+      "korish": 12374
     }
   ]
 }
