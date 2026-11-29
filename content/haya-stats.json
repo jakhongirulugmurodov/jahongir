@@ -1,13 +1,13 @@
 {
-  "yangilandi": "2026-11-29T15:53+00:00",
+  "yangilandi": "2026-11-29T16:53+00:00",
   "akkaunt": "haya.perfum",
-  "obunachi": 80,
+  "obunachi": 79,
   "postlar": 7,
   "reels": {
     "18654155899014726": {
       "fayl": "haya1.mp4",
       "vaqt": "2026-11-23T17:04+05:00",
-      "views": 2823,
+      "views": 2828,
       "reach": 1985,
       "likes": 106,
       "comments": 25,
@@ -17,8 +17,8 @@
     "18079877081460676": {
       "fayl": "haya2.mp4",
       "vaqt": "2026-11-24T17:02+05:00",
-      "views": 2020,
-      "reach": 1466,
+      "views": 2026,
+      "reach": 1472,
       "likes": 102,
       "comments": 43,
       "saved": 7,
@@ -27,18 +27,18 @@
     "18378681793212157": {
       "fayl": "haya3.mp4",
       "vaqt": "2026-11-25T17:03+05:00",
-      "views": 1574,
-      "reach": 1184,
-      "likes": 76,
-      "comments": 23,
+      "views": 1582,
+      "reach": 1185,
+      "likes": 77,
+      "comments": 25,
       "saved": 7,
       "shares": 59
     },
     "18362689510221847": {
       "fayl": "haya4.mp4",
       "vaqt": "2026-11-26T17:03+05:00",
-      "views": 1685,
-      "reach": 1286,
+      "views": 1688,
+      "reach": 1292,
       "likes": 86,
       "comments": 75,
       "saved": 5,
@@ -47,7 +47,7 @@
     "18119155724039363": {
       "fayl": "haya5.mp4",
       "vaqt": "2026-11-27T17:02+05:00",
-      "views": 1585,
+      "views": 1587,
       "reach": 1227,
       "likes": 60,
       "comments": 42,
@@ -57,8 +57,8 @@
     "18133441027868773": {
       "fayl": "haya6.mp4",
       "vaqt": "2026-11-28T17:00+05:00",
-      "views": 1831,
-      "reach": 1339,
+      "views": 1835,
+      "reach": 1341,
       "likes": 78,
       "comments": 76,
       "saved": 7,
@@ -67,9 +67,9 @@
     "18107855696014353": {
       "fayl": "haya7.mp4",
       "vaqt": "2026-11-29T17:01+05:00",
-      "views": 856,
-      "reach": 607,
-      "likes": 49,
+      "views": 1112,
+      "reach": 807,
+      "likes": 58,
       "comments": 46,
       "saved": 5,
       "shares": 78
@@ -113,8 +113,8 @@
     },
     {
       "kun": "2026-11-29",
-      "obunachi": 80,
-      "korish": 12374
+      "obunachi": 79,
+      "korish": 12658
     }
   ]
 }
