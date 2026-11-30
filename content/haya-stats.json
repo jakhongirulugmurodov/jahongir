@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-11-30T13:32+00:00",
+  "yangilandi": "2026-11-30T13:53+00:00",
   "akkaunt": "haya.perfum",
   "obunachi": 79,
   "postlar": 8,
@@ -7,7 +7,7 @@
     "18654155899014726": {
       "fayl": "haya1.mp4",
       "vaqt": "2026-11-23T17:04+05:00",
-      "views": 2835,
+      "views": 2836,
       "reach": 1988,
       "likes": 107,
       "comments": 25,
@@ -17,7 +17,7 @@
     "18079877081460676": {
       "fayl": "haya2.mp4",
       "vaqt": "2026-11-24T17:02+05:00",
-      "views": 2030,
+      "views": 2032,
       "reach": 1472,
       "likes": 103,
       "comments": 43,
@@ -27,7 +27,7 @@
     "18378681793212157": {
       "fayl": "haya3.mp4",
       "vaqt": "2026-11-25T17:03+05:00",
-      "views": 1590,
+      "views": 1592,
       "reach": 1196,
       "likes": 77,
       "comments": 25,
@@ -37,7 +37,7 @@
     "18362689510221847": {
       "fayl": "haya4.mp4",
       "vaqt": "2026-11-26T17:03+05:00",
-      "views": 1699,
+      "views": 1701,
       "reach": 1301,
       "likes": 86,
       "comments": 75,
@@ -47,7 +47,7 @@
     "18119155724039363": {
       "fayl": "haya5.mp4",
       "vaqt": "2026-11-27T17:02+05:00",
-      "views": 1596,
+      "views": 1598,
       "reach": 1232,
       "likes": 62,
       "comments": 42,
@@ -57,7 +57,7 @@
     "18133441027868773": {
       "fayl": "haya6.mp4",
       "vaqt": "2026-11-28T17:00+05:00",
-      "views": 1851,
+      "views": 1853,
       "reach": 1355,
       "likes": 78,
       "comments": 76,
@@ -67,8 +67,8 @@
     "18107855696014353": {
       "fayl": "haya7.mp4",
       "vaqt": "2026-11-29T17:01+05:00",
-      "views": 1704,
-      "reach": 1320,
+      "views": 1707,
+      "reach": 1322,
       "likes": 79,
       "comments": 51,
       "saved": 9,
@@ -77,10 +77,10 @@
     "18173686120488368": {
       "fayl": "haya8.mp4",
       "vaqt": "2026-11-30T17:00+05:00",
-      "views": 435,
-      "reach": 224,
-      "likes": 55,
-      "comments": 78,
+      "views": 548,
+      "reach": 262,
+      "likes": 63,
+      "comments": 82,
       "saved": 0,
       "shares": 93
     }
@@ -129,7 +129,7 @@
     {
       "kun": "2026-11-30",
       "obunachi": 79,
-      "korish": 13740
+      "korish": 13867
     }
   ]
 }
