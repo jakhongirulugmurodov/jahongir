@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-11-30T14:53+00:00",
+  "yangilandi": "2026-11-30T16:54+00:00",
   "akkaunt": "haya.perfum",
   "obunachi": 80,
   "postlar": 8,
@@ -7,8 +7,8 @@
     "18654155899014726": {
       "fayl": "haya1.mp4",
       "vaqt": "2026-11-23T17:04+05:00",
-      "views": 2840,
-      "reach": 1988,
+      "views": 2843,
+      "reach": 1990,
       "likes": 107,
       "comments": 25,
       "saved": 11,
@@ -17,8 +17,8 @@
     "18079877081460676": {
       "fayl": "haya2.mp4",
       "vaqt": "2026-11-24T17:02+05:00",
-      "views": 2037,
-      "reach": 1472,
+      "views": 2039,
+      "reach": 1474,
       "likes": 103,
       "comments": 43,
       "saved": 7,
@@ -27,8 +27,8 @@
     "18378681793212157": {
       "fayl": "haya3.mp4",
       "vaqt": "2026-11-25T17:03+05:00",
-      "views": 1597,
-      "reach": 1198,
+      "views": 1600,
+      "reach": 1200,
       "likes": 77,
       "comments": 25,
       "saved": 7,
@@ -37,8 +37,8 @@
     "18362689510221847": {
       "fayl": "haya4.mp4",
       "vaqt": "2026-11-26T17:03+05:00",
-      "views": 1707,
-      "reach": 1305,
+      "views": 1712,
+      "reach": 1311,
       "likes": 86,
       "comments": 75,
       "saved": 5,
@@ -47,8 +47,8 @@
     "18119155724039363": {
       "fayl": "haya5.mp4",
       "vaqt": "2026-11-27T17:02+05:00",
-      "views": 1604,
-      "reach": 1236,
+      "views": 1608,
+      "reach": 1238,
       "likes": 62,
       "comments": 42,
       "saved": 1,
@@ -57,9 +57,9 @@
     "18133441027868773": {
       "fayl": "haya6.mp4",
       "vaqt": "2026-11-28T17:00+05:00",
-      "views": 1860,
-      "reach": 1357,
-      "likes": 78,
+      "views": 1867,
+      "reach": 1360,
+      "likes": 79,
       "comments": 76,
       "saved": 7,
       "shares": 77
@@ -67,8 +67,8 @@
     "18107855696014353": {
       "fayl": "haya7.mp4",
       "vaqt": "2026-11-29T17:01+05:00",
-      "views": 1726,
-      "reach": 1333,
+      "views": 1735,
+      "reach": 1335,
       "likes": 79,
       "comments": 51,
       "saved": 9,
@@ -77,12 +77,12 @@
     "18173686120488368": {
       "fayl": "haya8.mp4",
       "vaqt": "2026-11-30T17:00+05:00",
-      "views": 1024,
-      "reach": 700,
-      "likes": 73,
-      "comments": 88,
+      "views": 1399,
+      "reach": 1028,
+      "likes": 81,
+      "comments": 96,
       "saved": 0,
-      "shares": 96
+      "shares": 97
     }
   },
   "tarix": [
@@ -129,7 +129,7 @@
     {
       "kun": "2026-11-30",
       "obunachi": 80,
-      "korish": 14395
+      "korish": 14803
     }
   ]
 }
