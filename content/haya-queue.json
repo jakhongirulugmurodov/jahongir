@@ -148,9 +148,20 @@
       "release": "haya-2026-11",
       "fayl": "haya8.mp4",
       "izoh": "Onangizga oxirgi marta qachon atir sovg‘a qilgansiz?\n\nOnalarimiz o‘zlariga deyarli hech narsa olishmaydi. Atir esa har kuni ishlatiladigan, har safar sizni eslatib turadigan sovg‘a.\n\nChanel Coco Mademoiselle iforiga yaqin atir — yoshga qaramaydigan klassika. Sitrus mevali notalar bilan ochiladi, keyin atirgul, oxirida iliq vanil qoladi.\n\nTo‘yga ham, mehmonga ham ketaveradi.\n\nPoddelka emas: bu ham original mahsulot, faqat ishlab chiqaruvchisi boshqa.\n\nDirektga “Coco” deb yozing — o‘zimiz yetkazib beramiz.\n\n#hayaperfum #atir #parfum #chanel #cocomademoiselle #onagasovga",
-      "holat": "kutmoqda",
+      "holat": "chiqdi",
       "story": "haya8-story.mp4",
-      "cover": "content/haya-cover/haya8.jpg"
+      "cover": "content/haya-cover/haya8.jpg",
+      "natija": {
+        "vaqt": "2026-11-30T17:00+05:00",
+        "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"18173686120488368\", \"xato\": null}"
+      },
+      "media_id": "18173686120488368",
+      "story_natija": {
+        "vaqt": "2026-11-30T17:01+05:00",
+        "ok": true,
+        "id": "18116423126224286",
+        "chiqish": "natija: {\"ok\": true, \"id\": \"18116423126224286\", \"xato\": null}"
+      }
     },
     {
       "vaqt": "2026-12-01T16:57+05:00",
