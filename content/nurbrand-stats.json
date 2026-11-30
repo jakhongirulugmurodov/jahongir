@@ -1,7 +1,7 @@
 {
-  "yangilandi": "2026-11-29T20:29+00:00",
+  "yangilandi": "2026-11-30T03:54+00:00",
   "akkaunt": "nur_brand_uzb",
-  "obunachi": 18502,
+  "obunachi": 18500,
   "postlar": 743,
   "reels": {
     "18186210172425788": {
@@ -67,8 +67,8 @@
     "18126427024912198": {
       "fayl": "nb-07.mp4",
       "vaqt": "2026-11-16T19:01+05:00",
-      "views": 726,
-      "reach": 599,
+      "views": 728,
+      "reach": 600,
       "likes": 6,
       "comments": 2,
       "saved": 0,
@@ -77,8 +77,8 @@
     "18094414109216467": {
       "fayl": "nb-08.mp4",
       "vaqt": "2026-11-17T19:01+05:00",
-      "views": 630,
-      "reach": 518,
+      "views": 636,
+      "reach": 520,
       "likes": 19,
       "comments": 2,
       "saved": 0,
@@ -87,7 +87,7 @@
     "18008827470096866": {
       "fayl": "nb-09.mp4",
       "vaqt": "2026-11-18T19:01+05:00",
-      "views": 2011,
+      "views": 2012,
       "reach": 1735,
       "likes": 38,
       "comments": 6,
@@ -97,8 +97,8 @@
     "18113005784636969": {
       "fayl": "nb-10.mp4",
       "vaqt": "2026-11-19T19:01+05:00",
-      "views": 392,
-      "reach": 323,
+      "views": 394,
+      "reach": 327,
       "likes": 14,
       "comments": 0,
       "saved": 0,
@@ -107,8 +107,8 @@
     "18002388696035088": {
       "fayl": "nb-11.mp4",
       "vaqt": "2026-11-20T19:01+05:00",
-      "views": 494,
-      "reach": 393,
+      "views": 496,
+      "reach": 395,
       "likes": 13,
       "comments": 3,
       "saved": 0,
@@ -117,8 +117,8 @@
     "18131816731865368": {
       "fayl": "v1_montaj.mp4",
       "vaqt": "2026-11-22T13:58+05:00",
-      "views": 1503,
-      "reach": 1267,
+      "views": 1506,
+      "reach": 1271,
       "likes": 27,
       "comments": 4,
       "saved": 1,
@@ -127,8 +127,8 @@
     "18148697524583011": {
       "fayl": "v2_montaj.mp4",
       "vaqt": "2026-11-23T17:02+05:00",
-      "views": 610,
-      "reach": 512,
+      "views": 613,
+      "reach": 513,
       "likes": 17,
       "comments": 4,
       "saved": 0,
@@ -137,8 +137,8 @@
     "18123763840956656": {
       "fayl": "v3_montaj.mp4",
       "vaqt": "2026-11-24T17:01+05:00",
-      "views": 501,
-      "reach": 409,
+      "views": 506,
+      "reach": 414,
       "likes": 11,
       "comments": 2,
       "saved": 1,
@@ -147,8 +147,8 @@
     "18140032735644185": {
       "fayl": "v4_montaj.mp4",
       "vaqt": "2026-11-25T17:01+05:00",
-      "views": 422,
-      "reach": 361,
+      "views": 426,
+      "reach": 365,
       "likes": 14,
       "comments": 3,
       "saved": 1,
@@ -157,8 +157,8 @@
     "18123186094948584": {
       "fayl": "v5_montaj.mp4",
       "vaqt": "2026-11-26T17:01+05:00",
-      "views": 432,
-      "reach": 328,
+      "views": 439,
+      "reach": 335,
       "likes": 12,
       "comments": 6,
       "saved": 0,
@@ -167,8 +167,8 @@
     "18148698643579610": {
       "fayl": "v6_montaj.mp4",
       "vaqt": "2026-11-27T17:00+05:00",
-      "views": 409,
-      "reach": 335,
+      "views": 412,
+      "reach": 337,
       "likes": 19,
       "comments": 1,
       "saved": 0,
@@ -177,8 +177,8 @@
     "17991771365921049": {
       "fayl": "v7_montaj.mp4",
       "vaqt": "2026-11-28T16:59+05:00",
-      "views": 309,
-      "reach": 256,
+      "views": 317,
+      "reach": 263,
       "likes": 9,
       "comments": 2,
       "saved": 1,
@@ -187,8 +187,8 @@
     "18118156541627378": {
       "fayl": "v8_montaj.mp4",
       "vaqt": "2026-11-29T16:59+05:00",
-      "views": 246,
-      "reach": 204,
+      "views": 258,
+      "reach": 217,
       "likes": 7,
       "comments": 1,
       "saved": 0,
@@ -295,6 +295,11 @@
       "kun": "2026-11-29",
       "obunachi": 18502,
       "korish": 16577
+    },
+    {
+      "kun": "2026-11-30",
+      "obunachi": 18500,
+      "korish": 16635
     }
   ]
 }
