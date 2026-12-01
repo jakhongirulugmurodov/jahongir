@@ -1,0 +1,19 @@
+name: Nexara hozir
+# Qo'lda: nexara navbatini bir marta ishlatadi (darhol belgilangan reels + keyin story). Soqchi ishi yangi secret'ni keyingi aylanishda oladi.
+on: workflow_dispatch
+permissions: { contents: write }
+concurrency: { group: nexara-hozir, cancel-in-progress: false }
+jobs:
+  bir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - env: { IG_TOKEN: "${{ secrets.IG_TOKEN_NEXARA }}" }
+        run: |
+          git config user.name "story-bot"; git config user.email "story-bot@users.noreply.github.com"
+          python3 scripts/nexara_queue.py || true
+          sleep 20
+          python3 scripts/nexara_queue.py || true
+          git add content/nexara-queue.json
+          git diff --cached --quiet || { git commit -qm "nexara: qo'lda chiqarildi"; git pull --rebase -q -X theirs && git push -q; }
