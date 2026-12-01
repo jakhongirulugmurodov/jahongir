@@ -8,10 +8,20 @@
       "release": "nexara-2026-12",
       "fayl": "v01_bolangiz-qayerda.mp4",
       "izoh": "Farzandingiz maktabdan chiqdi. Hozir qayerdaligini bilasizmi? 📍\n\nHoco Y108 — bolalar uchun aqlli soat:\n• Bola qayerdaligini telefoningizdagi ilovada xaritada ko‘rib turasiz\n• Xavotir olsangiz, soatiga to‘g‘ridan-to‘g‘ri qo‘ng‘iroq qilasiz\n• Sim karta qo‘yiladi, 4G‘da ishlaydi\n• Instagram, Telegram, TikTok yo‘q — bola darsdan chalg‘imaydi\n• Yomg‘ir va qo‘l yuvishdan qo‘rqmaydi (suzish uchun emas)\n\n💰 Narxi: 490 000 so‘m\n\nBu postni farzandi maktabga boradigan ota-onalarga yuboring.\n\n📍 Manzil: Chilonzor 1-kvartal, 1 (mo‘ljal: Maxway)\n🕙 Har kuni 10:00–22:00\n📞 +998 97 120 01 00\n🚚 Butun O‘zbekiston bo‘ylab yetkazib beramiz\n\nHar bir mahsulotni oldingizda ochib, yoqib, tekshirib beramiz — hammasi ishlasa, shundan keyin to‘laysiz.",
-      "holat": "kutmoqda",
+      "holat": "chiqdi",
       "cover": "content/nexara/v01-cover.jpg",
       "story": "v01_bolangiz-qayerda.mp4",
-      "darhol": true
+      "natija": {
+        "vaqt": "2026-12-01T22:41+05:00",
+        "ok": true,
+        "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"18106743905033406\", \"xato\": null}\n"
+      },
+      "media_id": "18106743905033406",
+      "story_natija": {
+        "vaqt": "2026-12-01T22:42+05:00",
+        "ok": true,
+        "chiqish": "natija: {\"ok\": true, \"id\": \"18123653588615374\", \"xato\": null}\n"
+      }
     },
     {
       "vaqt": "2026-12-03T20:00+05:00",
