@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-11-30T18:53+00:00",
+  "yangilandi": "2026-12-01T03:53+00:00",
   "akkaunt": "haya.perfum",
   "obunachi": 81,
   "postlar": 8,
@@ -7,7 +7,7 @@
     "18654155899014726": {
       "fayl": "haya1.mp4",
       "vaqt": "2026-11-23T17:04+05:00",
-      "views": 2843,
+      "views": 2845,
       "reach": 1990,
       "likes": 107,
       "comments": 25,
@@ -17,7 +17,7 @@
     "18079877081460676": {
       "fayl": "haya2.mp4",
       "vaqt": "2026-11-24T17:02+05:00",
-      "views": 2042,
+      "views": 2046,
       "reach": 1474,
       "likes": 103,
       "comments": 43,
@@ -27,7 +27,7 @@
     "18378681793212157": {
       "fayl": "haya3.mp4",
       "vaqt": "2026-11-25T17:03+05:00",
-      "views": 1600,
+      "views": 1601,
       "reach": 1202,
       "likes": 77,
       "comments": 25,
@@ -37,8 +37,8 @@
     "18362689510221847": {
       "fayl": "haya4.mp4",
       "vaqt": "2026-11-26T17:03+05:00",
-      "views": 1715,
-      "reach": 1314,
+      "views": 1717,
+      "reach": 1316,
       "likes": 86,
       "comments": 75,
       "saved": 5,
@@ -47,8 +47,8 @@
     "18119155724039363": {
       "fayl": "haya5.mp4",
       "vaqt": "2026-11-27T17:02+05:00",
-      "views": 1610,
-      "reach": 1240,
+      "views": 1615,
+      "reach": 1243,
       "likes": 62,
       "comments": 42,
       "saved": 1,
@@ -57,8 +57,8 @@
     "18133441027868773": {
       "fayl": "haya6.mp4",
       "vaqt": "2026-11-28T17:00+05:00",
-      "views": 1870,
-      "reach": 1360,
+      "views": 1875,
+      "reach": 1364,
       "likes": 79,
       "comments": 76,
       "saved": 7,
@@ -67,8 +67,8 @@
     "18107855696014353": {
       "fayl": "haya7.mp4",
       "vaqt": "2026-11-29T17:01+05:00",
-      "views": 1749,
-      "reach": 1347,
+      "views": 1759,
+      "reach": 1351,
       "likes": 79,
       "comments": 51,
       "saved": 9,
@@ -77,10 +77,10 @@
     "18173686120488368": {
       "fayl": "haya8.mp4",
       "vaqt": "2026-11-30T17:00+05:00",
-      "views": 1601,
-      "reach": 1177,
-      "likes": 83,
-      "comments": 106,
+      "views": 1693,
+      "reach": 1240,
+      "likes": 87,
+      "comments": 110,
       "saved": 0,
       "shares": 98
     }
@@ -130,6 +130,11 @@
       "kun": "2026-11-30",
       "obunachi": 81,
       "korish": 15030
+    },
+    {
+      "kun": "2026-12-01",
+      "obunachi": 81,
+      "korish": 15151
     }
   ]
 }
