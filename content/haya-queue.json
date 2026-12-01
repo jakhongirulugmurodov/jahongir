@@ -168,9 +168,20 @@
       "release": "haya-2026-11",
       "fayl": "haya9.mp4",
       "izoh": "Ko‘pchilik bir xil atirda yuradi. Siz ajralib turing.\n\nGaba iforiga yaqin atirni ko‘pchilik hali bilmaydi, lekin bir marta hidlagan odam yana so‘raydi.\n\nSersuv, tetik meva hidi bilan ochiladi — shirin emas. Keyin yengil gul chiqadi.\n\nUniseks: erkakka ham, ayolga ham. Har kuni ishlatish uchun.\n\nPoddelka emas: bu ham original mahsulot, faqat ishlab chiqaruvchisi boshqa.\n\nDirektga “Gaba” deb yozing — yetkazib beramiz.\n\n#hayaperfum #atir #parfum #gaba #hormoneparis #uniseks",
-      "holat": "kutmoqda",
+      "holat": "chiqdi",
       "story": "haya9-story.mp4",
-      "cover": "content/haya-cover/haya9.jpg"
+      "cover": "content/haya-cover/haya9.jpg",
+      "natija": {
+        "vaqt": "2026-12-01T17:00+05:00",
+        "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"18123550223072618\", \"xato\": null}"
+      },
+      "media_id": "18123550223072618",
+      "story_natija": {
+        "vaqt": "2026-12-01T17:00+05:00",
+        "ok": true,
+        "id": "17911990014670897",
+        "chiqish": "natija: {\"ok\": true, \"id\": \"17911990014670897\", \"xato\": null}"
+      }
     }
   ]
 }
