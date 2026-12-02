@@ -3,12 +3,13 @@ name: IG asl fayl sinovi
 on:
   workflow_dispatch:
     inputs:
-      url: { description: "video URL", required: true }
+      url: { description: "video URL", required: false }
+      id: { description: "mavjud konteyner id (faqat holatini tekshirish)", required: false }
 jobs:
   sinov:
     runs-on: ubuntu-latest
     steps:
-      - env: { T: "${{ secrets.IG_TOKEN_NURBRAND }}", U: "${{ inputs.url }}" }
+      - env: { T: "${{ secrets.IG_TOKEN_NURBRAND }}", U: "${{ inputs.url }}", CID: "${{ inputs.id }}" }
         run: |
           python3 - <<'P'
           import json, os, time, urllib.request, urllib.parse
@@ -19,7 +20,7 @@ jobs:
               try: return json.load(urllib.request.urlopen(r, timeout=90))
               except urllib.error.HTTPError as e: return json.load(e)
           uid=call("me", fields="user_id")["user_id"]
-          c=call(f"{uid}/media","POST", media_type="REELS", video_url=os.environ["U"], share_to_feed="false")
+          c={"id":os.environ["CID"]} if os.environ.get("CID") else call(f"{uid}/media","POST", media_type="REELS", video_url=os.environ["U"], share_to_feed="false")
           print("konteyner:", json.dumps(c)[:400])
           if "id" in c:
               for _ in range(60):
