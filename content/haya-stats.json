@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-12-02T13:54+00:00",
+  "yangilandi": "2026-12-02T14:53+00:00",
   "akkaunt": "haya.perfum",
   "obunachi": 84,
   "postlar": 9,
@@ -7,7 +7,7 @@
     "18654155899014726": {
       "fayl": "haya1.mp4",
       "vaqt": "2026-11-23T17:04+05:00",
-      "views": 2855,
+      "views": 2857,
       "reach": 1993,
       "likes": 108,
       "comments": 25,
@@ -68,7 +68,7 @@
       "fayl": "haya7.mp4",
       "vaqt": "2026-11-29T17:01+05:00",
       "views": 1798,
-      "reach": 1378,
+      "reach": 1380,
       "likes": 81,
       "comments": 51,
       "saved": 9,
@@ -77,7 +77,7 @@
     "18173686120488368": {
       "fayl": "haya8.mp4",
       "vaqt": "2026-11-30T17:00+05:00",
-      "views": 1856,
+      "views": 1857,
       "reach": 1331,
       "likes": 89,
       "comments": 108,
@@ -87,8 +87,8 @@
     "18123550223072618": {
       "fayl": "haya9.mp4",
       "vaqt": "2026-12-01T17:00+05:00",
-      "views": 1678,
-      "reach": 1264,
+      "views": 1679,
+      "reach": 1267,
       "likes": 62,
       "comments": 44,
       "saved": 3,
@@ -149,7 +149,7 @@
     {
       "kun": "2026-12-02",
       "obunachi": 84,
-      "korish": 17271
+      "korish": 17275
     }
   ]
 }
