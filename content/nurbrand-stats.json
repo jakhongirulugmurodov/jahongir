@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-12-02T15:54+00:00",
+  "yangilandi": "2026-12-02T16:54+00:00",
   "akkaunt": "nur_brand_uzb",
   "obunachi": 18493,
   "postlar": 747,
@@ -38,7 +38,7 @@
       "fayl": "nb-04.mp4",
       "vaqt": "2026-11-13T19:00+05:00",
       "views": 724,
-      "reach": 551,
+      "reach": 552,
       "likes": 27,
       "comments": 6,
       "saved": 2,
@@ -87,7 +87,7 @@
     "18008827470096866": {
       "fayl": "nb-09.mp4",
       "vaqt": "2026-11-18T19:01+05:00",
-      "views": 2030,
+      "views": 2031,
       "reach": 1753,
       "likes": 38,
       "comments": 6,
@@ -117,7 +117,7 @@
     "18131816731865368": {
       "fayl": "v1_montaj.mp4",
       "vaqt": "2026-11-22T13:58+05:00",
-      "views": 1537,
+      "views": 1538,
       "reach": 1297,
       "likes": 27,
       "comments": 4,
@@ -157,8 +157,8 @@
     "18123186094948584": {
       "fayl": "v5_montaj.mp4",
       "vaqt": "2026-11-26T17:01+05:00",
-      "views": 513,
-      "reach": 398,
+      "views": 514,
+      "reach": 400,
       "likes": 13,
       "comments": 6,
       "saved": 0,
@@ -178,7 +178,7 @@
       "fayl": "v7_montaj.mp4",
       "vaqt": "2026-11-28T16:59+05:00",
       "views": 369,
-      "reach": 313,
+      "reach": 314,
       "likes": 9,
       "comments": 2,
       "saved": 1,
@@ -187,7 +187,7 @@
     "18118156541627378": {
       "fayl": "v8_montaj.mp4",
       "vaqt": "2026-11-29T16:59+05:00",
-      "views": 339,
+      "views": 340,
       "reach": 286,
       "likes": 8,
       "comments": 1,
@@ -197,7 +197,7 @@
     "18147296335717818": {
       "fayl": "v10_montaj.mp4",
       "vaqt": "2026-11-30T16:59+05:00",
-      "views": 2280,
+      "views": 2281,
       "reach": 1840,
       "likes": 27,
       "comments": 4,
@@ -207,8 +207,8 @@
     "18133708870867834": {
       "fayl": "v11_montaj.mp4",
       "vaqt": "2026-12-01T16:58+05:00",
-      "views": 1297,
-      "reach": 1131,
+      "views": 1299,
+      "reach": 1133,
       "likes": 14,
       "comments": 3,
       "saved": 0,
@@ -217,10 +217,10 @@
     "18013634303782011": {
       "fayl": "v12_montaj.mp4",
       "vaqt": "2026-12-02T16:58+05:00",
-      "views": 261,
-      "reach": 213,
-      "likes": 5,
-      "comments": 1,
+      "views": 290,
+      "reach": 236,
+      "likes": 9,
+      "comments": 4,
       "saved": 0,
       "shares": 0
     }
@@ -339,7 +339,7 @@
     {
       "kun": "2026-12-02",
       "obunachi": 18493,
-      "korish": 20993
+      "korish": 21029
     }
   ]
 }
