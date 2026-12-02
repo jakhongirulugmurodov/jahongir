@@ -1,0 +1,30 @@
+name: IG asl fayl sinovi
+# Faqat sinov: reels konteyneri yaratiladi va Instagram qabul qiladimi tekshiriladi. HECH NARSA JOYLANMAYDI (media_publish chaqirilmaydi).
+on:
+  workflow_dispatch:
+    inputs:
+      url: { description: "video URL", required: true }
+jobs:
+  sinov:
+    runs-on: ubuntu-latest
+    steps:
+      - env: { T: "${{ secrets.IG_TOKEN_NURBRAND }}", U: "${{ inputs.url }}" }
+        run: |
+          python3 - <<'P'
+          import json, os, time, urllib.request, urllib.parse
+          T=os.environ["T"]; B="https://graph.instagram.com/v23.0/"
+          def call(p, m="GET", **a):
+              a["access_token"]=T; q=urllib.parse.urlencode(a)
+              r=urllib.request.Request(B+p+("?"+q if m=="GET" else ""), q.encode() if m=="POST" else None)
+              try: return json.load(urllib.request.urlopen(r, timeout=90))
+              except urllib.error.HTTPError as e: return json.load(e)
+          uid=call("me", fields="user_id")["user_id"]
+          c=call(f"{uid}/media","POST", media_type="REELS", video_url=os.environ["U"], share_to_feed="false")
+          print("konteyner:", json.dumps(c)[:400])
+          if "id" in c:
+              for _ in range(60):
+                  s=call(c["id"], fields="status_code,status"); print(s)
+                  if s.get("status_code") in ("FINISHED","ERROR","EXPIRED"): break
+                  time.sleep(10)
+          print("NATIJA (joylanmadi, faqat sinov)")
+          P
