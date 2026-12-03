@@ -1,5 +1,6 @@
 name: Instagram coverini olish
 # Qo'lda: berilgan reels fayllarining Instagram coverini artifact qilib beradi (YouTube'ga qo'lda qo'yish uchun).
+permissions: { contents: write }
 on:
   workflow_dispatch:
     inputs:
@@ -11,12 +12,13 @@ jobs:
       - uses: actions/checkout@v4
       - env: { T: "${{ secrets.IG_TOKEN_OSISH }}", F: "${{ inputs.fayllar }}" }
         run: |
-          mkdir -p cover && python3 - <<'P'
+          mkdir -p content/yt-cover && cd content/.. && python3 - <<'P'
           import json, os, urllib.request, urllib.parse
           m = {x["fayl"]: x.get("media_id") for x in json.load(open("content/reels-queue.json"))["navbat"] if x.get("media_id")}
           for f in os.environ["F"].split():
               r = json.load(urllib.request.urlopen("https://graph.instagram.com/v23.0/" + m[f] + "?" + urllib.parse.urlencode({"fields": "thumbnail_url", "access_token": os.environ["T"]})))
-              open("cover/" + f.replace(".mp4", "-cover.jpg"), "wb").write(urllib.request.urlopen(r["thumbnail_url"]).read()); print("ok", f)
+              open("content/yt-cover/" + f.replace(".mp4", "-cover.jpg"), "wb").write(urllib.request.urlopen(r["thumbnail_url"]).read()); print("ok", f)
           P
-      - uses: actions/upload-artifact@v4
-        with: { name: coverlar, path: cover/ }
+      - run: |
+          git config user.name "story-bot"; git config user.email "story-bot@users.noreply.github.com"
+          git add content/yt-cover && git commit -qm "yt-cover: Instagram coverlari" && for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
