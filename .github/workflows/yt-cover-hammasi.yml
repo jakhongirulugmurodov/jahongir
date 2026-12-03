@@ -15,4 +15,4 @@ jobs:
         run: |
           git config user.name "story-bot"; git config user.email "story-bot@users.noreply.github.com"
           python3 scripts/yt_queue.py; python3 scripts/yt_queue.py
-          git add content/yt-queue.json; git diff --cached --quiet || { git commit -qm "yt: coverlar"; git pull --rebase -q -X ours && git push -q; }
+          git add content/yt-queue.json; git diff --cached --quiet || { git commit -qm "yt: coverlar"; for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done; }

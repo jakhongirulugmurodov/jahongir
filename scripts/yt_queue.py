@@ -60,12 +60,14 @@ def cover(fayl, rec, at):  # 03-12: Instagram reels coveri YouTube Shorts'ga ham
                                {"Authorization": "Bearer " + at, "Content-Type": "image/jpeg"}, method="POST"), timeout=90)
         rec["cover"] = now.isoformat(timespec="minutes"); rec.pop("cover_xato", None); print("yt: cover qo'yildi", fayl)
     except Exception as e:
+        if getattr(e, "code", 0) == 429: print("yt: cover 429 (YouTube cheklovi) — keyinroq", fayl); return "429"
         rec["cover_xato"] = (rec.get("cover_xato", 0) or 0) + 1; print("yt: cover xato", fayl, str(getattr(e, "code", e))[:100])
 def coverlar():  # coversiz chiqqanlarga (har ishga tushishda ko'pi bilan 10 ta, 3 urinish)
     q = [(k, v) for k, v in yq["chiqdi"].items() if v.get("ok") and not v.get("cover") and (v.get("cover_xato") or 0) < 3 and MEDIA.get(k)][:10]
     if not q or not IGT: return
     at = token()
-    for k, v in q: cover(k, v, at)
+    for k, v in q:
+        if cover(k, v, at) == "429": break
 
 def matn(izoh):
     birinchi = re.sub(r"[\U0001F300-\U0001FAFF☀-➿️#]", "", (izoh or "").strip().split("\n")[0]).strip()
