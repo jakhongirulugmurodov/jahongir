@@ -48,7 +48,7 @@ if "id" not in c and tags:
     print("user_tags rad etildi, tegsiz qayta urinamiz:", json.dumps(c.get("error", c), ensure_ascii=False)[:200])
     c = cont([], [])
 if "id" not in c: sys.exit("konteyner xato: " + json.dumps(c.get("error", c), ensure_ascii=False))
-for _ in range(120):  # video ishlov berilishi bir necha daqiqa olishi mumkin
+for _ in range(int(os.environ.get("IG_KUTISH_SEK", "600")) // 5):  # video ishlov berilishi bir necha daqiqa olishi mumkin (03-12: Nexara katta fayllar uchun uzaytirildi)
     s = call(c["id"], fields="status_code,status")
     if s.get("status_code") == "FINISHED": break
     if s.get("status_code") == "ERROR": sys.exit("Instagram videoni qabul qilmadi: " + str(s.get("status")))

@@ -30,7 +30,7 @@ for x in q["navbat"]:
     v = datetime.fromisoformat(x["vaqt"]).astimezone(TZ)
     if x["holat"] == "kutmoqda" and (v <= now or x.get("darhol")):
         open("/tmp/nx-cap.txt", "w").write(x.get("izoh", ""))
-        env = {**os.environ, "IG_USER_TAGS": "", "IG_COLLABS": "", "IG_TRIAL": ""}
+        env = {**os.environ, "IG_USER_TAGS": "", "IG_COLLABS": "", "IG_TRIAL": "", "IG_KUTISH_SEK": "1200"}
         if x.get("cover"): env["IG_COVER_URL"] = raw(x["cover"])
         r = subprocess.run(["python3", "scripts/ig_reel.py", rel(x, x["fayl"]), "/tmp/nx-cap.txt"], env=env, capture_output=True, text=True, timeout=900)
         ok = r.returncode == 0; out = (r.stdout + r.stderr)[-600:]
