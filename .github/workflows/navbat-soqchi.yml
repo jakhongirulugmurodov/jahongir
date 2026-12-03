@@ -41,7 +41,7 @@ jobs:
             IG_TOKEN="$IG_TOKEN_NEXARA" python3 scripts/nexara_queue.py || true   # @nexara.uz (1-12): reels + muqova + story
             python3 scripts/tg_buyruq.py || true   # Telegram botdagi "Reels hozir chiqsin" tugmasi
             IG_TOKEN="$IG_TOKEN_OSISH" python3 scripts/reels_queue.py || true
-            python3 scripts/yt_queue.py || true   # Ekspert gapirsin YouTube Shorts (27-11): Instagram'dagi reels shu kuni YouTube'ga ham
+            IG_TOKEN_OSISH="$IG_TOKEN_OSISH" python3 scripts/yt_queue.py || true   # Ekspert gapirsin YouTube Shorts (27-11): Instagram'dagi reels shu kuni YouTube'ga ham
             git add content/story-queue.json content/story-map.json content/lenta-queue.json content/reels-queue.json content/reels-soatlik.json content/tg-buyruq.json content/nurbrand-queue.json content/haya-queue.json content/yt-queue.json content/nexara-queue.json
             if ! git diff --cached --quiet; then
               git commit -qm "navbat: yangi story/post chiqdi"

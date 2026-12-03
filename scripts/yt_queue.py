@@ -48,6 +48,25 @@ def token():
     d = urllib.parse.urlencode({"client_id": CID, "client_secret": CS, "refresh_token": RT, "grant_type": "refresh_token"}).encode()
     try: return json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", d, timeout=60))["access_token"]
     except urllib.error.HTTPError as e: sys.exit("yt: token xato " + e.read().decode()[:200])
+IGT = os.environ.get("IG_TOKEN_OSISH", "").strip()
+MEDIA = {x["fayl"]: x.get("media_id") for x in rq["navbat"] if x.get("media_id")}
+def cover(fayl, rec, at):  # 03-12: Instagram reels coveri YouTube Shorts'ga ham (thumbnails.set)
+    mid = MEDIA.get(fayl)
+    if not (IGT and mid and rec.get("id")): return
+    try:
+        m = json.load(urllib.request.urlopen("https://graph.instagram.com/v23.0/" + mid + "?" + urllib.parse.urlencode({"fields": "thumbnail_url", "access_token": IGT}), timeout=60))
+        img = urllib.request.urlopen(m["thumbnail_url"], timeout=60).read()
+        urllib.request.urlopen(urllib.request.Request("https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=" + rec["id"], img,
+                               {"Authorization": "Bearer " + at, "Content-Type": "image/jpeg"}, method="POST"), timeout=90)
+        rec["cover"] = now.isoformat(timespec="minutes"); rec.pop("cover_xato", None); print("yt: cover qo'yildi", fayl)
+    except Exception as e:
+        rec["cover_xato"] = (rec.get("cover_xato", 0) or 0) + 1; print("yt: cover xato", fayl, str(getattr(e, "code", e))[:100])
+def coverlar():  # coversiz chiqqanlarga (har ishga tushishda ko'pi bilan 10 ta, 3 urinish)
+    q = [(k, v) for k, v in yq["chiqdi"].items() if v.get("ok") and not v.get("cover") and (v.get("cover_xato") or 0) < 3 and MEDIA.get(k)][:10]
+    if not q or not IGT: return
+    at = token()
+    for k, v in q: cover(k, v, at)
+
 def matn(izoh):
     birinchi = re.sub(r"[\U0001F300-\U0001FAFF☀-➿️#]", "", (izoh or "").strip().split("\n")[0]).strip()
     sarlavha = (birinchi[:90].rsplit(" ", 1)[0] if len(birinchi) > 90 else birinchi) or "Ekspert gapirsin"
@@ -74,7 +93,7 @@ def statistika():
 
 x = tanla()
 if x is None:
-    if not sinov: statistika()
+    if not sinov: statistika(); coverlar()
     open(Q, "w").write(json.dumps(yq, ensure_ascii=False, indent=2)); sys.exit(0)
 
 rec = yq["chiqdi"].setdefault(x["fayl"], {})
@@ -96,6 +115,7 @@ try:
     rec.update({"ok": True, "id": r["id"], "vaqt": now.isoformat(timespec="minutes"), "holat": r.get("status", {}).get("privacyStatus"), "sarlavha": title})
     rec.pop("xato", None)
     print("yt: chiqdi", x["fayl"], r["id"], rec["holat"])
+    cover(x["fayl"], rec, at)
 except urllib.error.HTTPError as e:
     rec.update({"ok": False, "vaqt": now.isoformat(timespec="minutes"), "xato": f"{e.code} {e.read().decode()[:300]}"}); print("yt: xato", x["fayl"], rec["xato"])
 except Exception as e:

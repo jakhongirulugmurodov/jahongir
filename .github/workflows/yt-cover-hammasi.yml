@@ -1,0 +1,18 @@
+name: YouTube coverlar (hammasi)
+# Qo'lda: coversiz chiqqan Shorts'larga Instagram coverini qo'yadi (yt_queue.py; 20:45–23:00 dan tashqarida video yuklamaydi).
+on: workflow_dispatch
+permissions: { contents: write }
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          IG_TOKEN_OSISH: ${{ secrets.IG_TOKEN_OSISH }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          git config user.name "story-bot"; git config user.email "story-bot@users.noreply.github.com"
+          python3 scripts/yt_queue.py; python3 scripts/yt_queue.py
+          git add content/yt-queue.json; git diff --cached --quiet || { git commit -qm "yt: coverlar"; git pull --rebase -q -X ours && git push -q; }
