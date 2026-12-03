@@ -1,0 +1,22 @@
+name: Instagram coverini olish
+# Qo'lda: berilgan reels fayllarining Instagram coverini artifact qilib beradi (YouTube'ga qo'lda qo'yish uchun).
+on:
+  workflow_dispatch:
+    inputs:
+      fayllar: { description: "reels fayl nomlari, bo'sh joy bilan", required: true }
+jobs:
+  ol:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: { T: "${{ secrets.IG_TOKEN_OSISH }}", F: "${{ inputs.fayllar }}" }
+        run: |
+          mkdir -p cover && python3 - <<'P'
+          import json, os, urllib.request, urllib.parse
+          m = {x["fayl"]: x.get("media_id") for x in json.load(open("content/reels-queue.json"))["navbat"] if x.get("media_id")}
+          for f in os.environ["F"].split():
+              r = json.load(urllib.request.urlopen("https://graph.instagram.com/v23.0/" + m[f] + "?" + urllib.parse.urlencode({"fields": "thumbnail_url", "access_token": os.environ["T"]})))
+              open("cover/" + f.replace(".mp4", "-cover.jpg"), "wb").write(urllib.request.urlopen(r["thumbnail_url"]).read()); print("ok", f)
+          P
+      - uses: actions/upload-artifact@v4
+        with: { name: coverlar, path: cover/ }
