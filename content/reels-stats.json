@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-12-03T13:54+00:00",
+  "yangilandi": "2026-12-03T14:54+00:00",
   "akkaunt": "ekspertgapirsin",
   "obunachi": 1761,
   "postlar": 48,
@@ -326,7 +326,7 @@
       "fayl": "32-video.mp4",
       "vaqt": "2026-10-30T13:32+05:00",
       "views": 6890,
-      "reach": 5224,
+      "reach": 5225,
       "likes": 126,
       "comments": 10,
       "saved": 65,
@@ -335,7 +335,7 @@
     "18118602343794624": {
       "fayl": "33-video.mp4",
       "vaqt": "2026-10-30T19:34+05:00",
-      "views": 7994,
+      "views": 7995,
       "reach": 5827,
       "likes": 342,
       "comments": 17,
@@ -465,7 +465,7 @@
     "17901495087608384": {
       "fayl": "84-video.mp4",
       "vaqt": "2026-11-02T08:01+05:00",
-      "views": 163830,
+      "views": 163839,
       "reach": 119801,
       "likes": 8367,
       "comments": 170,
@@ -515,8 +515,8 @@
     "17906868420599745": {
       "fayl": "41-video.mp4",
       "vaqt": "2026-11-03T11:03+05:00",
-      "views": 82867,
-      "reach": 58607,
+      "views": 82887,
+      "reach": 58642,
       "likes": 2642,
       "comments": 131,
       "saved": 596,
@@ -586,7 +586,7 @@
       "fayl": "44-video.mp4",
       "vaqt": "2026-11-04T17:03+05:00",
       "views": 1982,
-      "reach": 1652,
+      "reach": 1655,
       "likes": 54,
       "comments": 6,
       "saved": 12,
@@ -645,7 +645,7 @@
     "18075577553484290": {
       "fayl": "47-video.mp4",
       "vaqt": "2026-11-05T17:05+05:00",
-      "views": 1727,
+      "views": 1728,
       "reach": 1422,
       "likes": 25,
       "comments": 22,
@@ -705,9 +705,9 @@
     "18104548904548287": {
       "fayl": "88-video.mp4",
       "vaqt": "2026-11-06T22:26+05:00",
-      "views": 29334,
+      "views": 29346,
       "reach": 21858,
-      "likes": 2115,
+      "likes": 2117,
       "comments": 56,
       "saved": 332,
       "shares": 847
@@ -755,9 +755,9 @@
     "18128141423315623": {
       "fayl": "89-video.mp4",
       "vaqt": "2026-11-07T16:18+05:00",
-      "views": 81720,
-      "reach": 55184,
-      "likes": 6583,
+      "views": 81745,
+      "reach": 55213,
+      "likes": 6585,
       "comments": 236,
       "saved": 625,
       "shares": 2201
@@ -795,7 +795,7 @@
     "17936486793146900": {
       "fayl": "90-video.mp4",
       "vaqt": "2026-11-09T08:01+05:00",
-      "views": 61356,
+      "views": 61362,
       "reach": 39384,
       "likes": 3192,
       "comments": 131,
@@ -1108,7 +1108,7 @@
       "views": 761,
       "reach": 555,
       "likes": 34,
-      "comments": 24,
+      "comments": 26,
       "saved": 6,
       "shares": 6
     },
@@ -1118,7 +1118,7 @@
       "views": 308,
       "reach": 245,
       "likes": 6,
-      "comments": 34,
+      "comments": 37,
       "saved": 2,
       "shares": 0
     },
@@ -1286,7 +1286,7 @@
       "fayl": "v32.mp4",
       "vaqt": "2026-11-22T04:44+05:00",
       "views": 14618,
-      "reach": 11238,
+      "reach": 11239,
       "likes": 465,
       "comments": 97,
       "saved": 84,
@@ -1315,8 +1315,8 @@
     "17958874884339846": {
       "fayl": "v35.mp4",
       "vaqt": "2026-11-24T20:30+05:00",
-      "views": 1218,
-      "reach": 857,
+      "views": 1219,
+      "reach": 858,
       "likes": 41,
       "comments": 60,
       "saved": 2,
@@ -1325,8 +1325,8 @@
     "18016718471763338": {
       "fayl": "v36.mp4",
       "vaqt": "2026-11-25T20:32+05:00",
-      "views": 12444,
-      "reach": 8934,
+      "views": 12445,
+      "reach": 8937,
       "likes": 327,
       "comments": 115,
       "saved": 50,
@@ -1345,7 +1345,7 @@
     "18436717870147513": {
       "fayl": "v38.mp4",
       "vaqt": "2026-11-27T20:31+05:00",
-      "views": 10454,
+      "views": 10456,
       "reach": 8430,
       "likes": 292,
       "comments": 36,
@@ -1697,7 +1697,7 @@
     {
       "kun": "2026-12-03",
       "obunachi": 1761,
-      "korish": 724683
+      "korish": 724761
     }
   ]
 }
