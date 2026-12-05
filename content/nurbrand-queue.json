@@ -388,8 +388,19 @@
       "release": "nurbrand-2026-12",
       "fayl": "NurBrand_v1.mp4",
       "izoh": "Bitta to‘liq zamokli modelni olti xil rangda olib kelib qo‘yganmiz. Eng qizig‘i, bu RAMSE brendiniki bo‘ladi.\n\nUsti katushka bo‘lib ketmaydi, qoliplari ham ideal chiqqan. Ranglarni qaranglar, qanaqa sochniy chiqqan: bordo rangi, to‘q jigarrang, qora rangi, oq rangi, to‘q kulrang va eng xaridorgir — to‘q ko‘k rangi.\n\nBemalol kelib xarid qilishga ulgurib qolinglar. O‘lchamlari M dan 3XL gacha chiqqan.\n\nO‘zbekiston bo‘ylab dostavka xizmatimiz ham mavjud. Sizlarni do‘konda kutib qolamiz. Sog‘-salomat bo‘linglar!",
-      "holat": "kutmoqda",
-      "story": "NurBrand_v1.mp4"
+      "holat": "chiqdi",
+      "story": "NurBrand_v1.mp4",
+      "natija": {
+        "vaqt": "2026-12-05T16:56+05:00",
+        "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"17986655391132232\", \"xato\": null}"
+      },
+      "media_id": "17986655391132232",
+      "story_natija": {
+        "vaqt": "2026-12-05T16:58+05:00",
+        "ok": true,
+        "id": "18124703387071041",
+        "chiqish": "natija: {\"ok\": true, \"id\": \"18124703387071041\", \"xato\": null}"
+      }
     },
     {
       "vaqt": "2026-12-06T16:56+05:00",
