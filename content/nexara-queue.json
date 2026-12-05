@@ -61,7 +61,12 @@
         "ok": true,
         "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"18654104401005323\", \"xato\": null}\n"
       },
-      "media_id": "18654104401005323"
+      "media_id": "18654104401005323",
+      "story_natija": {
+        "vaqt": "2026-12-05T20:02+05:00",
+        "ok": true,
+        "chiqish": "natija: {\"ok\": true, \"id\": \"18105933821543187\", \"xato\": null}\n"
+      }
     },
     {
       "vaqt": "2026-12-07T20:00+05:00",
