@@ -53,9 +53,15 @@
       "release": "nexara-2026-12",
       "fayl": "v03_oddiy-soat-emas.mp4",
       "izoh": "Farzandingizga telefon ham, smart soat ham bergingiz yo‘q, lekin qayerdaligini bilmoqchisiz?\n\nHoco E112 — ko‘rinishidan oddiy soat, ichida treker:\n• iPhone’dagi Find My ilovasida bola qayerdaligi ko‘rinadi\n• Ekrani yo‘q — bola chalg‘imaydi\n• Zaryadlash shart emas: batareyasi 9 oydan 1 yilgacha yetadi (qutisidagi ma’lumot)\n• ❗ Faqat iPhone bilan ishlaydi (Android’ga ulanmaydi)\n\n🎨 Ranglari: oq, ko‘k\n💰 Narxi: 308 000 so‘m\n\niPhone ishlatadigan ota-onalarga yuboring.\n\n📍 Manzil: Chilonzor 1-kvartal, 1 (mo‘ljal: Maxway)\n🕙 Har kuni 10:00–22:00\n📞 +998 97 120 01 00\n🚚 Butun O‘zbekiston bo‘ylab yetkazib beramiz\n\nHar bir mahsulotni oldingizda ochib, yoqib, tekshirib beramiz — hammasi ishlasa, shundan keyin to‘laysiz.",
-      "holat": "kutmoqda",
+      "holat": "chiqdi",
       "cover": "content/nexara/v03-cover.jpg",
-      "story": "v03_oddiy-soat-emas.mp4"
+      "story": "v03_oddiy-soat-emas.mp4",
+      "natija": {
+        "vaqt": "2026-12-05T20:00+05:00",
+        "ok": true,
+        "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"18654104401005323\", \"xato\": null}\n"
+      },
+      "media_id": "18654104401005323"
     },
     {
       "vaqt": "2026-12-07T20:00+05:00",
