@@ -81,7 +81,12 @@
         "ok": true,
         "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"18352872568253708\", \"xato\": null}\n"
       },
-      "media_id": "18352872568253708"
+      "media_id": "18352872568253708",
+      "story_natija": {
+        "vaqt": "2026-12-07T20:02+05:00",
+        "ok": false,
+        "chiqish": "natija: {\"ok\": false, \"id\": null, \"xato\": \"Media ID is not available\"}\n"
+      }
     },
     {
       "vaqt": "2026-12-09T20:00+05:00",
