@@ -10,7 +10,7 @@ if os.path.exists("content/nurbrand-pauza"): print("nurbrand: pauza"); sys.exit(
 q = json.load(open(Q)); now = datetime.now(TZ)
 kut = [x for x in q["navbat"] if x.get("holat") == "kutmoqda"]
 T = lambda s: datetime.fromisoformat(s).astimezone(TZ)
-bugun = [x for x in q["navbat"] if x.get("holat") in ("chiqdi", "xato") and T(x["natija"]["vaqt"]).date() == now.date()]
+bugun = [x for x in q["navbat"] if x.get("holat") in ("chiqdi", "xato") and T(x["natija"]["vaqt"]).date() == now.date() and not x.get("qoshimcha")]  # 07-12: "darhol" bilan chiqqan qo'shimcha post shu kungi shom postini to'smaydi
 def shom(d):  # Toshkent (41.30N, 69.24E) quyosh botishi (NOAA usuli, refraksiya bilan), mahalliy vaqt
     lat, lon = 41.2995, 69.2401; n = d.timetuple().tm_yday; g = 2 * math.pi / 365 * (n - 1 + (18 - 12) / 24)
     eq = 229.18 * (0.000075 + 0.001868 * math.cos(g) - 0.032077 * math.sin(g) - 0.014615 * math.cos(2 * g) - 0.040849 * math.sin(2 * g))
@@ -43,7 +43,7 @@ for x in kut:
 # Reels'i chiqib, storysi hali chiqmaganlar (masalan 22-11 dagi 4K sinov) — shomdan keyin storysi chiqadi
 qarz = next((x for x in q["navbat"] if x.get("holat") == "chiqdi" and x.get("story") and not x.get("story_natija")), None)
 d = next((x for x in kut if x.get("darhol")), None)
-if d: joyla(d); d.pop("darhol", None)
+if d: d["qoshimcha"] = True; joyla(d); d.pop("darhol", None)
 elif kut and not bugun and shom(now.date()) <= now and now.hour < 23 and T(kut[0]["vaqt"]).date() <= now.date(): joyla(kut[0])
 elif qarz and (qarz.get("story_darhol") or (shom(now.date()) <= now and now.hour < 23)): story(qarz); qarz.pop("story_darhol", None)  # "story_darhol": true — storyni hozir
 else:
