@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-12-07T16:53+00:00",
+  "yangilandi": "2026-12-07T17:53+00:00",
   "akkaunt": "nur_brand_uzb",
   "obunachi": 18473,
   "postlar": 756,
@@ -17,8 +17,8 @@
     "18155967613528004": {
       "fayl": "nb-02.mp4",
       "vaqt": "2026-11-11T19:01+05:00",
-      "views": 2090,
-      "reach": 1742,
+      "views": 2091,
+      "reach": 1744,
       "likes": 29,
       "comments": 2,
       "saved": 3,
@@ -157,8 +157,8 @@
     "18123186094948584": {
       "fayl": "v5_montaj.mp4",
       "vaqt": "2026-11-26T17:01+05:00",
-      "views": 581,
-      "reach": 446,
+      "views": 583,
+      "reach": 449,
       "likes": 14,
       "comments": 6,
       "saved": 1,
@@ -177,7 +177,7 @@
     "17991771365921049": {
       "fayl": "v7_montaj.mp4",
       "vaqt": "2026-11-28T16:59+05:00",
-      "views": 421,
+      "views": 424,
       "reach": 348,
       "likes": 9,
       "comments": 2,
@@ -217,8 +217,8 @@
     "18013634303782011": {
       "fayl": "v12_montaj.mp4",
       "vaqt": "2026-12-02T16:58+05:00",
-      "views": 637,
-      "reach": 538,
+      "views": 641,
+      "reach": 544,
       "likes": 17,
       "comments": 6,
       "saved": 0,
@@ -237,8 +237,8 @@
     "18121951982111466": {
       "fayl": "v15_montaj.mp4",
       "vaqt": "2026-12-04T16:58+05:00",
-      "views": 1480,
-      "reach": 1338,
+      "views": 1481,
+      "reach": 1341,
       "likes": 21,
       "comments": 4,
       "saved": 1,
@@ -267,8 +267,8 @@
     "18382433920243060": {
       "fayl": "NurBrand2_v3.mp4",
       "vaqt": "2026-12-07T16:58+05:00",
-      "views": 370,
-      "reach": 291,
+      "views": 395,
+      "reach": 324,
       "likes": 13,
       "comments": 2,
       "saved": 0,
@@ -277,8 +277,8 @@
     "18113519504525749": {
       "fayl": "NurBrand2_v15.mp4",
       "vaqt": "2026-12-07T14:13+05:00",
-      "views": 263,
-      "reach": 200,
+      "views": 268,
+      "reach": 204,
       "likes": 17,
       "comments": 3,
       "saved": 0,
@@ -424,7 +424,7 @@
     {
       "kun": "2026-12-07",
       "obunachi": 18473,
-      "korish": 25231
+      "korish": 25272
     }
   ]
 }
