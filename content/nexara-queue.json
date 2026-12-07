@@ -73,9 +73,15 @@
       "release": "nexara-2026-12",
       "fayl": "v04_uch-xil-narx.mp4",
       "izoh": "Bolalar soatining uch xil narxi bor. Farqi nimada? 👇\n\n1️⃣ Hoco Y105A — 358 000 so‘m\nQo‘ng‘iroq va GPS joylashuv. Boshlang‘ich sinf bolalari uchun yetarli.\n\n2️⃣ Hoco Y106 — 485 000 so‘m\nKatta ekran, kamera, 4G. Ranglari: ko‘k, qora, pushti.\n\n3️⃣ Hoco Y107 — 539 000 so‘m\nDumaloq, sport ko‘rinishda. “Bolalar soatini taqmayman” deydigan katta bolalar uchun. Ranglari: qora, to‘q sariq.\n\nQaysi biri mosligini bilmasangiz, izohga farzandingizning yoshini yozing — javob beramiz.\n\n📍 Manzil: Chilonzor 1-kvartal, 1 (mo‘ljal: Maxway)\n🕙 Har kuni 10:00–22:00\n📞 +998 97 120 01 00\n🚚 Butun O‘zbekiston bo‘ylab yetkazib beramiz\n\nHar bir mahsulotni oldingizda ochib, yoqib, tekshirib beramiz — hammasi ishlasa, shundan keyin to‘laysiz.",
-      "holat": "kutmoqda",
+      "holat": "chiqdi",
       "cover": "content/nexara/v04-cover.jpg",
-      "story": "v04_uch-xil-narx.mp4"
+      "story": "v04_uch-xil-narx.mp4",
+      "natija": {
+        "vaqt": "2026-12-07T20:00+05:00",
+        "ok": true,
+        "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"18352872568253708\", \"xato\": null}\n"
+      },
+      "media_id": "18352872568253708"
     },
     {
       "vaqt": "2026-12-09T20:00+05:00",
