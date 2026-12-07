@@ -522,9 +522,20 @@
       "release": "nurbrand-2026-12",
       "fayl": "NurBrand2_v15.mp4",
       "izoh": "Hurmatli Nur Brand mijozlari, bizga katta assortimentda qishki kiyimlar keldi: olimpiykalar, kurtkalar, oyoq kiyimlar, shim va shalvarlar, trikolar.\n\nKo‘rishingiz mumkin, juda chiroyli ranglarda, har xil rasvetkalarda olib kelib qo‘yganmiz. O‘lchamlarning hozircha hammasi bor.\n\nBemalol kelaveringlar — bilasizlar, do‘konimiz ertalab 10:00 dan kechki 24:00 gacha ishlaydi. Sizlarni do‘konimizda kutib qolamiz.\n\nYaxshi kiyiningizlar, sovuqda o‘zingizni issiq saqlang.\n\nSog‘-salomat bo‘linglar, jonlaringiz sog‘ bo‘lsin!",
-      "holat": "kutmoqda",
+      "holat": "chiqdi",
       "story": "NurBrand2_v15.mp4",
-      "darhol": true
+      "qoshimcha": true,
+      "natija": {
+        "vaqt": "2026-12-07T14:13+05:00",
+        "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"18113519504525749\", \"xato\": null}"
+      },
+      "media_id": "18113519504525749",
+      "story_natija": {
+        "vaqt": "2026-12-07T14:14+05:00",
+        "ok": true,
+        "id": "17969611347216658",
+        "chiqish": "natija: {\"ok\": true, \"id\": \"17969611347216658\", \"xato\": null}"
+      }
     }
   ]
 }
