@@ -42,7 +42,7 @@ for x in q["navbat"]:
     if x["holat"] == "chiqdi" and x.get("story") and not x.get("story_natija"):
         s = x["story"]
         if s.endswith(".mp4"):
-            r = subprocess.run(["python3", "scripts/ig_story_video.py", rel(x, s)], capture_output=True, text=True, timeout=600)
+            r = subprocess.run(["python3", "scripts/ig_story_video.py", rel(x, s)], capture_output=True, text=True, timeout=1500)
             ok, info = r.returncode == 0, (r.stdout + r.stderr)[-300:]
         else:
             ok, info = story_img(raw(s))
