@@ -1,8 +1,8 @@
 {
-  "yangilandi": "2026-12-08T11:53+00:00",
+  "yangilandi": "2026-12-08T12:53+00:00",
   "akkaunt": "nur_brand_uzb",
   "obunachi": 18477,
-  "postlar": 756,
+  "postlar": 757,
   "reels": {
     "18186210172425788": {
       "fayl": "nb-01.mp4",
@@ -197,7 +197,7 @@
     "18147296335717818": {
       "fayl": "v10_montaj.mp4",
       "vaqt": "2026-11-30T16:59+05:00",
-      "views": 2520,
+      "views": 2521,
       "reach": 2017,
       "likes": 29,
       "comments": 4,
@@ -227,7 +227,7 @@
     "18140620642641600": {
       "fayl": "v13_montaj.mp4",
       "vaqt": "2026-12-03T16:58+05:00",
-      "views": 420,
+      "views": 421,
       "reach": 330,
       "likes": 15,
       "comments": 4,
@@ -237,8 +237,8 @@
     "18121951982111466": {
       "fayl": "v15_montaj.mp4",
       "vaqt": "2026-12-04T16:58+05:00",
-      "views": 1490,
-      "reach": 1352,
+      "views": 1491,
+      "reach": 1353,
       "likes": 21,
       "comments": 4,
       "saved": 1,
@@ -257,8 +257,8 @@
     "18087774143400461": {
       "fayl": "NurBrand_v2.mp4",
       "vaqt": "2026-12-06T16:57+05:00",
-      "views": 343,
-      "reach": 263,
+      "views": 346,
+      "reach": 264,
       "likes": 14,
       "comments": 2,
       "saved": 0,
@@ -267,18 +267,28 @@
     "18382433920243060": {
       "fayl": "NurBrand2_v3.mp4",
       "vaqt": "2026-12-07T16:58+05:00",
-      "views": 1006,
-      "reach": 849,
+      "views": 1011,
+      "reach": 852,
       "likes": 21,
       "comments": 2,
       "saved": 1,
       "shares": 1
     },
+    "18455207353127464": {
+      "fayl": "NurBrand2_v4.mp4",
+      "vaqt": "2026-12-08T16:58+05:00",
+      "views": 143,
+      "reach": 58,
+      "likes": 3,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0
+    },
     "18113519504525749": {
       "fayl": "NurBrand2_v15.mp4",
       "vaqt": "2026-12-07T14:13+05:00",
-      "views": 330,
-      "reach": 248,
+      "views": 334,
+      "reach": 251,
       "likes": 21,
       "comments": 3,
       "saved": 0,
@@ -429,7 +439,7 @@
     {
       "kun": "2026-12-08",
       "obunachi": 18477,
-      "korish": 26059
+      "korish": 26217
     }
   ]
 }
