@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-12-08T18:16+00:00",
+  "yangilandi": "2026-12-08T18:53+00:00",
   "akkaunt": "nur_brand_uzb",
   "obunachi": 18476,
   "postlar": 757,
@@ -147,7 +147,7 @@
     "18140032735644185": {
       "fayl": "v4_montaj.mp4",
       "vaqt": "2026-11-25T17:01+05:00",
-      "views": 514,
+      "views": 515,
       "reach": 445,
       "likes": 16,
       "comments": 4,
@@ -197,7 +197,7 @@
     "18147296335717818": {
       "fayl": "v10_montaj.mp4",
       "vaqt": "2026-11-30T16:59+05:00",
-      "views": 2536,
+      "views": 2537,
       "reach": 2027,
       "likes": 29,
       "comments": 4,
@@ -227,7 +227,7 @@
     "18140620642641600": {
       "fayl": "v13_montaj.mp4",
       "vaqt": "2026-12-03T16:58+05:00",
-      "views": 435,
+      "views": 436,
       "reach": 343,
       "likes": 16,
       "comments": 4,
@@ -238,7 +238,7 @@
       "fayl": "v15_montaj.mp4",
       "vaqt": "2026-12-04T16:58+05:00",
       "views": 1502,
-      "reach": 1364,
+      "reach": 1365,
       "likes": 21,
       "comments": 4,
       "saved": 1,
@@ -267,7 +267,7 @@
     "18382433920243060": {
       "fayl": "NurBrand2_v3.mp4",
       "vaqt": "2026-12-07T16:58+05:00",
-      "views": 1039,
+      "views": 1042,
       "reach": 869,
       "likes": 21,
       "comments": 2,
@@ -277,19 +277,19 @@
     "18455207353127464": {
       "fayl": "NurBrand2_v4.mp4",
       "vaqt": "2026-12-08T16:58+05:00",
-      "views": 1664,
-      "reach": 1366,
-      "likes": 35,
-      "comments": 8,
+      "views": 1768,
+      "reach": 1464,
+      "likes": 40,
+      "comments": 10,
       "saved": 4,
       "shares": 5
     },
     "18113519504525749": {
       "fayl": "NurBrand2_v15.mp4",
       "vaqt": "2026-12-07T14:13+05:00",
-      "views": 355,
+      "views": 357,
       "reach": 275,
-      "likes": 22,
+      "likes": 23,
       "comments": 3,
       "saved": 0,
       "shares": 0
@@ -439,7 +439,7 @@
     {
       "kun": "2026-12-08",
       "obunachi": 18476,
-      "korish": 27927
+      "korish": 28039
     }
   ]
 }
