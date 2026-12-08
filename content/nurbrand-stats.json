@@ -1,7 +1,7 @@
 {
-  "yangilandi": "2026-12-08T12:53+00:00",
+  "yangilandi": "2026-12-08T13:53+00:00",
   "akkaunt": "nur_brand_uzb",
-  "obunachi": 18477,
+  "obunachi": 18472,
   "postlar": 757,
   "reels": {
     "18186210172425788": {
@@ -197,7 +197,7 @@
     "18147296335717818": {
       "fayl": "v10_montaj.mp4",
       "vaqt": "2026-11-30T16:59+05:00",
-      "views": 2521,
+      "views": 2522,
       "reach": 2017,
       "likes": 29,
       "comments": 4,
@@ -228,7 +228,7 @@
       "fayl": "v13_montaj.mp4",
       "vaqt": "2026-12-03T16:58+05:00",
       "views": 421,
-      "reach": 330,
+      "reach": 331,
       "likes": 15,
       "comments": 4,
       "saved": 0,
@@ -247,7 +247,7 @@
     "17986655391132232": {
       "fayl": "NurBrand_v1.mp4",
       "vaqt": "2026-12-05T16:56+05:00",
-      "views": 337,
+      "views": 338,
       "reach": 263,
       "likes": 15,
       "comments": 2,
@@ -257,8 +257,8 @@
     "18087774143400461": {
       "fayl": "NurBrand_v2.mp4",
       "vaqt": "2026-12-06T16:57+05:00",
-      "views": 346,
-      "reach": 264,
+      "views": 348,
+      "reach": 265,
       "likes": 14,
       "comments": 2,
       "saved": 0,
@@ -267,8 +267,8 @@
     "18382433920243060": {
       "fayl": "NurBrand2_v3.mp4",
       "vaqt": "2026-12-07T16:58+05:00",
-      "views": 1011,
-      "reach": 852,
+      "views": 1014,
+      "reach": 854,
       "likes": 21,
       "comments": 2,
       "saved": 1,
@@ -277,19 +277,19 @@
     "18455207353127464": {
       "fayl": "NurBrand2_v4.mp4",
       "vaqt": "2026-12-08T16:58+05:00",
-      "views": 143,
-      "reach": 58,
-      "likes": 3,
-      "comments": 0,
+      "views": 233,
+      "reach": 146,
+      "likes": 7,
+      "comments": 2,
       "saved": 0,
-      "shares": 0
+      "shares": 1
     },
     "18113519504525749": {
       "fayl": "NurBrand2_v15.mp4",
       "vaqt": "2026-12-07T14:13+05:00",
-      "views": 334,
-      "reach": 251,
-      "likes": 21,
+      "views": 338,
+      "reach": 255,
+      "likes": 22,
       "comments": 3,
       "saved": 0,
       "shares": 0
@@ -438,8 +438,8 @@
     },
     {
       "kun": "2026-12-08",
-      "obunachi": 18477,
-      "korish": 26217
+      "obunachi": 18472,
+      "korish": 26318
     }
   ]
 }
