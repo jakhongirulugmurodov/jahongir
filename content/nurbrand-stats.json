@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-12-09T09:53+00:00",
+  "yangilandi": "2026-12-09T10:53+00:00",
   "akkaunt": "nur_brand_uzb",
   "obunachi": 18479,
   "postlar": 757,
@@ -177,8 +177,8 @@
     "17991771365921049": {
       "fayl": "v7_montaj.mp4",
       "vaqt": "2026-11-28T16:59+05:00",
-      "views": 439,
-      "reach": 361,
+      "views": 443,
+      "reach": 362,
       "likes": 9,
       "comments": 2,
       "saved": 1,
@@ -217,7 +217,7 @@
     "18013634303782011": {
       "fayl": "v12_montaj.mp4",
       "vaqt": "2026-12-02T16:58+05:00",
-      "views": 671,
+      "views": 672,
       "reach": 572,
       "likes": 18,
       "comments": 6,
@@ -237,7 +237,7 @@
     "18121951982111466": {
       "fayl": "v15_montaj.mp4",
       "vaqt": "2026-12-04T16:58+05:00",
-      "views": 1521,
+      "views": 1524,
       "reach": 1386,
       "likes": 21,
       "comments": 4,
@@ -247,7 +247,7 @@
     "17986655391132232": {
       "fayl": "NurBrand_v1.mp4",
       "vaqt": "2026-12-05T16:56+05:00",
-      "views": 362,
+      "views": 363,
       "reach": 283,
       "likes": 15,
       "comments": 2,
@@ -257,8 +257,8 @@
     "18087774143400461": {
       "fayl": "NurBrand_v2.mp4",
       "vaqt": "2026-12-06T16:57+05:00",
-      "views": 389,
-      "reach": 294,
+      "views": 390,
+      "reach": 295,
       "likes": 15,
       "comments": 2,
       "saved": 1,
@@ -267,7 +267,7 @@
     "18382433920243060": {
       "fayl": "NurBrand2_v3.mp4",
       "vaqt": "2026-12-07T16:58+05:00",
-      "views": 1075,
+      "views": 1076,
       "reach": 895,
       "likes": 23,
       "comments": 2,
@@ -277,11 +277,11 @@
     "18455207353127464": {
       "fayl": "NurBrand2_v4.mp4",
       "vaqt": "2026-12-08T16:58+05:00",
-      "views": 2645,
-      "reach": 2261,
-      "likes": 81,
-      "comments": 12,
-      "saved": 11,
+      "views": 2808,
+      "reach": 2427,
+      "likes": 89,
+      "comments": 13,
+      "saved": 12,
       "shares": 14
     },
     "18113519504525749": {
@@ -444,7 +444,7 @@
     {
       "kun": "2026-12-09",
       "obunachi": 18479,
-      "korish": 29137
+      "korish": 29311
     }
   ]
 }
