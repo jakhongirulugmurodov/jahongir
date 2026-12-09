@@ -1,0 +1,21 @@
+name: YouTube kanal coverlari
+on:
+  workflow_dispatch:
+    inputs:
+      qoy: { description: "1 = coverlarni qo'yish, bo'sh = faqat ro'yxat", required: false }
+permissions: { contents: write }
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          QOY: ${{ inputs.qoy }}
+          IG_TOKEN_OSISH: ${{ secrets.IG_TOKEN_OSISH }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          python3 scripts/yt_kanal_cover.py
+          git config user.name "story-bot"; git config user.email "story-bot@users.noreply.github.com"
+          git add content/yt-kanal-cover.json; git diff --cached --quiet || { git commit -qm "yt kanal cover ro'yxati"; for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done; }
