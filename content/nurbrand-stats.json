@@ -1,7 +1,7 @@
 {
-  "yangilandi": "2026-12-09T16:53+00:00",
+  "yangilandi": "2026-12-09T17:53+00:00",
   "akkaunt": "nur_brand_uzb",
-  "obunachi": 18481,
+  "obunachi": 18483,
   "postlar": 758,
   "reels": {
     "18186210172425788": {
@@ -127,8 +127,8 @@
     "18148697524583011": {
       "fayl": "v2_montaj.mp4",
       "vaqt": "2026-11-23T17:02+05:00",
-      "views": 685,
-      "reach": 579,
+      "views": 686,
+      "reach": 580,
       "likes": 18,
       "comments": 5,
       "saved": 0,
@@ -187,8 +187,8 @@
     "18118156541627378": {
       "fayl": "v8_montaj.mp4",
       "vaqt": "2026-11-29T16:59+05:00",
-      "views": 422,
-      "reach": 352,
+      "views": 425,
+      "reach": 353,
       "likes": 9,
       "comments": 2,
       "saved": 0,
@@ -198,7 +198,7 @@
       "fayl": "v10_montaj.mp4",
       "vaqt": "2026-11-30T16:59+05:00",
       "views": 2568,
-      "reach": 2049,
+      "reach": 2052,
       "likes": 29,
       "comments": 4,
       "saved": 4,
@@ -217,8 +217,8 @@
     "18013634303782011": {
       "fayl": "v12_montaj.mp4",
       "vaqt": "2026-12-02T16:58+05:00",
-      "views": 682,
-      "reach": 580,
+      "views": 686,
+      "reach": 581,
       "likes": 18,
       "comments": 6,
       "saved": 0,
@@ -237,8 +237,8 @@
     "18121951982111466": {
       "fayl": "v15_montaj.mp4",
       "vaqt": "2026-12-04T16:58+05:00",
-      "views": 1530,
-      "reach": 1392,
+      "views": 1533,
+      "reach": 1394,
       "likes": 21,
       "comments": 4,
       "saved": 1,
@@ -247,8 +247,8 @@
     "17986655391132232": {
       "fayl": "NurBrand_v1.mp4",
       "vaqt": "2026-12-05T16:56+05:00",
-      "views": 374,
-      "reach": 294,
+      "views": 377,
+      "reach": 296,
       "likes": 15,
       "comments": 2,
       "saved": 0,
@@ -257,8 +257,8 @@
     "18087774143400461": {
       "fayl": "NurBrand_v2.mp4",
       "vaqt": "2026-12-06T16:57+05:00",
-      "views": 401,
-      "reach": 306,
+      "views": 403,
+      "reach": 310,
       "likes": 15,
       "comments": 2,
       "saved": 1,
@@ -267,8 +267,8 @@
     "18382433920243060": {
       "fayl": "NurBrand2_v3.mp4",
       "vaqt": "2026-12-07T16:58+05:00",
-      "views": 1089,
-      "reach": 907,
+      "views": 1092,
+      "reach": 909,
       "likes": 23,
       "comments": 2,
       "saved": 1,
@@ -277,9 +277,9 @@
     "18455207353127464": {
       "fayl": "NurBrand2_v4.mp4",
       "vaqt": "2026-12-08T16:58+05:00",
-      "views": 3574,
-      "reach": 3072,
-      "likes": 134,
+      "views": 3630,
+      "reach": 3131,
+      "likes": 135,
       "comments": 16,
       "saved": 14,
       "shares": 31
@@ -287,9 +287,9 @@
     "18125289550988190": {
       "fayl": "NurBrand2_v5.mp4",
       "vaqt": "2026-12-09T16:57+05:00",
-      "views": 249,
-      "reach": 193,
-      "likes": 9,
+      "views": 254,
+      "reach": 199,
+      "likes": 10,
       "comments": 1,
       "saved": 0,
       "shares": 0
@@ -297,8 +297,8 @@
     "18113519504525749": {
       "fayl": "NurBrand2_v15.mp4",
       "vaqt": "2026-12-07T14:13+05:00",
-      "views": 407,
-      "reach": 316,
+      "views": 411,
+      "reach": 322,
       "likes": 24,
       "comments": 3,
       "saved": 0,
@@ -453,8 +453,8 @@
     },
     {
       "kun": "2026-12-09",
-      "obunachi": 18481,
-      "korish": 30467
+      "obunachi": 18483,
+      "korish": 30551
     }
   ]
 }
