@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-12-10T17:53+00:00",
+  "yangilandi": "2026-12-10T18:03+00:00",
   "akkaunt": "nur_brand_uzb",
   "obunachi": 18479,
   "postlar": 759,
@@ -227,7 +227,7 @@
     "18140620642641600": {
       "fayl": "v13_montaj.mp4",
       "vaqt": "2026-12-03T16:58+05:00",
-      "views": 463,
+      "views": 464,
       "reach": 369,
       "likes": 16,
       "comments": 4,
@@ -277,8 +277,8 @@
     "18455207353127464": {
       "fayl": "NurBrand2_v4.mp4",
       "vaqt": "2026-12-08T16:58+05:00",
-      "views": 3807,
-      "reach": 3235,
+      "views": 3808,
+      "reach": 3240,
       "likes": 141,
       "comments": 17,
       "saved": 14,
@@ -297,8 +297,8 @@
     "17898477015683631": {
       "fayl": "NurBrand2_v6.mp4",
       "vaqt": "2026-12-10T16:56+05:00",
-      "views": 249,
-      "reach": 199,
+      "views": 250,
+      "reach": 202,
       "likes": 6,
       "comments": 2,
       "saved": 0,
@@ -469,7 +469,7 @@
     {
       "kun": "2026-12-10",
       "obunachi": 18479,
-      "korish": 31198
+      "korish": 31201
     }
   ]
 }
