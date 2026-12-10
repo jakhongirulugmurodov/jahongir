@@ -483,8 +483,19 @@
       "release": "nurbrand-2026-12",
       "fayl": "NurBrand2_v6.mp4",
       "izoh": "Yangilik — puxovik kurtkalarimiz keldi!\n\nKo‘rishinglar mumkin, stoyka yoqali qilib ishlangan. Qoliplari ideal chiqqan, yenglari manjetli.\n\nKalta model: qora, jigarrang va kulrang ranglarda. Kiyganingizda ham chiroyli turadi.\n\nO‘lchamlari L dan 4XL gacha, 100% Xitoy fabrichniy. Narxini ham zo‘r qilganmiz — 400 000 so‘mdan xarid qilishingiz mumkin.\n\nO‘zbekiston bo‘ylab dostavka xizmatimiz bor, bemalol dostavka qildirasizlar. Mo‘ljal: do‘konimiz Qator-qator sport tovarlari chorrahasi oldida.\n\nErtalab 10:00 dan 24:00 gacha ishlaymiz. Sizlarni do‘konda kutib qolamiz. Sog‘-salomat bo‘linglar!",
-      "holat": "kutmoqda",
-      "story": "NurBrand2_v6.mp4"
+      "holat": "chiqdi",
+      "story": "NurBrand2_v6.mp4",
+      "natija": {
+        "vaqt": "2026-12-10T16:56+05:00",
+        "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"17898477015683631\", \"xato\": null}"
+      },
+      "media_id": "17898477015683631",
+      "story_natija": {
+        "vaqt": "2026-12-10T16:57+05:00",
+        "ok": true,
+        "id": "18112052087255943",
+        "chiqish": "natija: {\"ok\": true, \"id\": \"18112052087255943\", \"xato\": null}"
+      }
     },
     {
       "vaqt": "2026-12-11T16:56+05:00",
