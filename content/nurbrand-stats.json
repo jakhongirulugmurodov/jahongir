@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-12-10T14:53+00:00",
+  "yangilandi": "2026-12-10T15:54+00:00",
   "akkaunt": "nur_brand_uzb",
   "obunachi": 18481,
   "postlar": 759,
@@ -208,7 +208,7 @@
       "fayl": "v11_montaj.mp4",
       "vaqt": "2026-12-01T16:58+05:00",
       "views": 1408,
-      "reach": 1211,
+      "reach": 1212,
       "likes": 17,
       "comments": 4,
       "saved": 0,
@@ -237,7 +237,7 @@
     "18121951982111466": {
       "fayl": "v15_montaj.mp4",
       "vaqt": "2026-12-04T16:58+05:00",
-      "views": 1548,
+      "views": 1549,
       "reach": 1411,
       "likes": 21,
       "comments": 4,
@@ -268,7 +268,7 @@
       "fayl": "NurBrand2_v3.mp4",
       "vaqt": "2026-12-07T16:58+05:00",
       "views": 1118,
-      "reach": 932,
+      "reach": 934,
       "likes": 23,
       "comments": 2,
       "saved": 1,
@@ -277,7 +277,7 @@
     "18455207353127464": {
       "fayl": "NurBrand2_v4.mp4",
       "vaqt": "2026-12-08T16:58+05:00",
-      "views": 3799,
+      "views": 3803,
       "reach": 3235,
       "likes": 141,
       "comments": 17,
@@ -287,8 +287,8 @@
     "18125289550988190": {
       "fayl": "NurBrand2_v5.mp4",
       "vaqt": "2026-12-09T16:57+05:00",
-      "views": 309,
-      "reach": 246,
+      "views": 312,
+      "reach": 248,
       "likes": 10,
       "comments": 1,
       "saved": 0,
@@ -297,9 +297,9 @@
     "17898477015683631": {
       "fayl": "NurBrand2_v6.mp4",
       "vaqt": "2026-12-10T16:56+05:00",
-      "views": 213,
-      "reach": 168,
-      "likes": 5,
+      "views": 229,
+      "reach": 182,
+      "likes": 6,
       "comments": 2,
       "saved": 0,
       "shares": 0
@@ -307,8 +307,8 @@
     "18113519504525749": {
       "fayl": "NurBrand2_v15.mp4",
       "vaqt": "2026-12-07T14:13+05:00",
-      "views": 435,
-      "reach": 338,
+      "views": 437,
+      "reach": 339,
       "likes": 25,
       "comments": 3,
       "saved": 0,
@@ -469,7 +469,7 @@
     {
       "kun": "2026-12-10",
       "obunachi": 18481,
-      "korish": 31138
+      "korish": 31164
     }
   ]
 }
