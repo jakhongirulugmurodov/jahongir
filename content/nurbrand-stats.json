@@ -1,7 +1,7 @@
 {
-  "yangilandi": "2026-12-11T15:53+00:00",
+  "yangilandi": "2026-12-11T16:54+00:00",
   "akkaunt": "nur_brand_uzb",
-  "obunachi": 18468,
+  "obunachi": 18467,
   "postlar": 760,
   "reels": {
     "18186210172425788": {
@@ -167,10 +167,10 @@
     "18148698643579610": {
       "fayl": "v6_montaj.mp4",
       "vaqt": "2026-11-27T17:00+05:00",
-      "views": 548,
+      "views": 551,
       "reach": 445,
-      "likes": 22,
-      "comments": 1,
+      "likes": 23,
+      "comments": 2,
       "saved": 1,
       "shares": 0
     },
@@ -257,8 +257,8 @@
     "18087774143400461": {
       "fayl": "NurBrand_v2.mp4",
       "vaqt": "2026-12-06T16:57+05:00",
-      "views": 443,
-      "reach": 341,
+      "views": 444,
+      "reach": 342,
       "likes": 15,
       "comments": 2,
       "saved": 1,
@@ -267,7 +267,7 @@
     "18382433920243060": {
       "fayl": "NurBrand2_v3.mp4",
       "vaqt": "2026-12-07T16:58+05:00",
-      "views": 1136,
+      "views": 1137,
       "reach": 953,
       "likes": 23,
       "comments": 2,
@@ -277,7 +277,7 @@
     "18455207353127464": {
       "fayl": "NurBrand2_v4.mp4",
       "vaqt": "2026-12-08T16:58+05:00",
-      "views": 3872,
+      "views": 3881,
       "reach": 3304,
       "likes": 144,
       "comments": 17,
@@ -297,8 +297,8 @@
     "17898477015683631": {
       "fayl": "NurBrand2_v6.mp4",
       "vaqt": "2026-12-10T16:56+05:00",
-      "views": 311,
-      "reach": 252,
+      "views": 313,
+      "reach": 253,
       "likes": 10,
       "comments": 2,
       "saved": 0,
@@ -307,11 +307,11 @@
     "18083916125397937": {
       "fayl": "NurBrand2_v7.mp4",
       "vaqt": "2026-12-11T16:57+05:00",
-      "views": 606,
-      "reach": 481,
-      "likes": 13,
+      "views": 801,
+      "reach": 619,
+      "likes": 15,
       "comments": 2,
-      "saved": 0,
+      "saved": 1,
       "shares": 1
     },
     "18113519504525749": {
@@ -483,8 +483,8 @@
     },
     {
       "kun": "2026-12-11",
-      "obunachi": 18468,
-      "korish": 32095
+      "obunachi": 18467,
+      "korish": 32306
     }
   ]
 }
