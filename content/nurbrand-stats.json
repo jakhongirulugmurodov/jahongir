@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-12-11T18:53+00:00",
+  "yangilandi": "2026-12-11T19:27+00:00",
   "akkaunt": "nur_brand_uzb",
   "obunachi": 18468,
   "postlar": 760,
@@ -177,8 +177,8 @@
     "17991771365921049": {
       "fayl": "v7_montaj.mp4",
       "vaqt": "2026-11-28T16:59+05:00",
-      "views": 460,
-      "reach": 380,
+      "views": 461,
+      "reach": 381,
       "likes": 10,
       "comments": 2,
       "saved": 1,
@@ -207,8 +207,8 @@
     "18133708870867834": {
       "fayl": "v11_montaj.mp4",
       "vaqt": "2026-12-01T16:58+05:00",
-      "views": 1411,
-      "reach": 1216,
+      "views": 1412,
+      "reach": 1218,
       "likes": 17,
       "comments": 4,
       "saved": 0,
@@ -237,8 +237,8 @@
     "18121951982111466": {
       "fayl": "v15_montaj.mp4",
       "vaqt": "2026-12-04T16:58+05:00",
-      "views": 1574,
-      "reach": 1431,
+      "views": 1575,
+      "reach": 1432,
       "likes": 21,
       "comments": 4,
       "saved": 1,
@@ -277,8 +277,8 @@
     "18455207353127464": {
       "fayl": "NurBrand2_v4.mp4",
       "vaqt": "2026-12-08T16:58+05:00",
-      "views": 3894,
-      "reach": 3304,
+      "views": 3900,
+      "reach": 3309,
       "likes": 144,
       "comments": 17,
       "saved": 14,
@@ -297,8 +297,8 @@
     "17898477015683631": {
       "fayl": "NurBrand2_v6.mp4",
       "vaqt": "2026-12-10T16:56+05:00",
-      "views": 319,
-      "reach": 259,
+      "views": 320,
+      "reach": 260,
       "likes": 10,
       "comments": 2,
       "saved": 0,
@@ -307,12 +307,12 @@
     "18083916125397937": {
       "fayl": "NurBrand2_v7.mp4",
       "vaqt": "2026-12-11T16:57+05:00",
-      "views": 1318,
-      "reach": 1161,
-      "likes": 21,
+      "views": 1345,
+      "reach": 1178,
+      "likes": 22,
       "comments": 3,
       "saved": 1,
-      "shares": 2
+      "shares": 1
     },
     "18113519504525749": {
       "fayl": "NurBrand2_v15.mp4",
@@ -484,7 +484,7 @@
     {
       "kun": "2026-12-11",
       "obunachi": 18468,
-      "korish": 32890
+      "korish": 32927
     }
   ]
 }
