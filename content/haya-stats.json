@@ -1,13 +1,13 @@
 {
-  "yangilandi": "2026-12-12T12:53+00:00",
+  "yangilandi": "2026-12-12T13:53+00:00",
   "akkaunt": "haya.perfum",
-  "obunachi": 110,
+  "obunachi": 113,
   "postlar": 9,
   "reels": {
     "18654155899014726": {
       "fayl": "haya1.mp4",
       "vaqt": "2026-11-23T17:04+05:00",
-      "views": 2886,
+      "views": 2887,
       "reach": 2003,
       "likes": 109,
       "comments": 25,
@@ -27,8 +27,8 @@
     "18378681793212157": {
       "fayl": "haya3.mp4",
       "vaqt": "2026-11-25T17:03+05:00",
-      "views": 1629,
-      "reach": 1214,
+      "views": 1631,
+      "reach": 1216,
       "likes": 78,
       "comments": 25,
       "saved": 7,
@@ -37,7 +37,7 @@
     "18362689510221847": {
       "fayl": "haya4.mp4",
       "vaqt": "2026-11-26T17:03+05:00",
-      "views": 1775,
+      "views": 1776,
       "reach": 1357,
       "likes": 86,
       "comments": 73,
@@ -47,8 +47,8 @@
     "18119155724039363": {
       "fayl": "haya5.mp4",
       "vaqt": "2026-11-27T17:02+05:00",
-      "views": 1687,
-      "reach": 1280,
+      "views": 1689,
+      "reach": 1282,
       "likes": 66,
       "comments": 40,
       "saved": 1,
@@ -57,7 +57,7 @@
     "18133441027868773": {
       "fayl": "haya6.mp4",
       "vaqt": "2026-11-28T17:00+05:00",
-      "views": 2070,
+      "views": 2072,
       "reach": 1483,
       "likes": 83,
       "comments": 74,
@@ -67,7 +67,7 @@
     "18107855696014353": {
       "fayl": "haya7.mp4",
       "vaqt": "2026-11-29T17:01+05:00",
-      "views": 1887,
+      "views": 1891,
       "reach": 1420,
       "likes": 82,
       "comments": 60,
@@ -77,9 +77,9 @@
     "18173686120488368": {
       "fayl": "haya8.mp4",
       "vaqt": "2026-11-30T17:00+05:00",
-      "views": 1967,
+      "views": 1968,
       "reach": 1390,
-      "likes": 93,
+      "likes": 92,
       "comments": 118,
       "saved": 0,
       "shares": 99
@@ -198,8 +198,8 @@
     },
     {
       "kun": "2026-12-12",
-      "obunachi": 110,
-      "korish": 17740
+      "obunachi": 113,
+      "korish": 17753
     }
   ]
 }
