@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-12-12T15:54+00:00",
+  "yangilandi": "2026-12-12T16:53+00:00",
   "akkaunt": "nur_brand_uzb",
   "obunachi": 18459,
   "postlar": 761,
@@ -178,7 +178,7 @@
       "fayl": "v7_montaj.mp4",
       "vaqt": "2026-11-28T16:59+05:00",
       "views": 463,
-      "reach": 383,
+      "reach": 384,
       "likes": 10,
       "comments": 2,
       "saved": 1,
@@ -217,7 +217,7 @@
     "18013634303782011": {
       "fayl": "v12_montaj.mp4",
       "vaqt": "2026-12-02T16:58+05:00",
-      "views": 707,
+      "views": 709,
       "reach": 593,
       "likes": 18,
       "comments": 6,
@@ -237,8 +237,8 @@
     "18121951982111466": {
       "fayl": "v15_montaj.mp4",
       "vaqt": "2026-12-04T16:58+05:00",
-      "views": 1585,
-      "reach": 1440,
+      "views": 1586,
+      "reach": 1441,
       "likes": 21,
       "comments": 4,
       "saved": 1,
@@ -247,8 +247,8 @@
     "17986655391132232": {
       "fayl": "NurBrand_v1.mp4",
       "vaqt": "2026-12-05T16:56+05:00",
-      "views": 412,
-      "reach": 323,
+      "views": 413,
+      "reach": 324,
       "likes": 15,
       "comments": 2,
       "saved": 0,
@@ -257,7 +257,7 @@
     "18087774143400461": {
       "fayl": "NurBrand_v2.mp4",
       "vaqt": "2026-12-06T16:57+05:00",
-      "views": 466,
+      "views": 468,
       "reach": 363,
       "likes": 16,
       "comments": 2,
@@ -277,8 +277,8 @@
     "18455207353127464": {
       "fayl": "NurBrand2_v4.mp4",
       "vaqt": "2026-12-08T16:58+05:00",
-      "views": 3946,
-      "reach": 3319,
+      "views": 3952,
+      "reach": 3324,
       "likes": 143,
       "comments": 17,
       "saved": 14,
@@ -307,8 +307,8 @@
     "18083916125397937": {
       "fayl": "NurBrand2_v7.mp4",
       "vaqt": "2026-12-11T16:57+05:00",
-      "views": 1482,
-      "reach": 1280,
+      "views": 1488,
+      "reach": 1284,
       "likes": 23,
       "comments": 3,
       "saved": 1,
@@ -317,9 +317,9 @@
     "17882537076564782": {
       "fayl": "NurBrand2_v8.mp4",
       "vaqt": "2026-12-12T16:57+05:00",
-      "views": 232,
-      "reach": 179,
-      "likes": 10,
+      "views": 245,
+      "reach": 193,
+      "likes": 11,
       "comments": 1,
       "saved": 0,
       "shares": 0
@@ -499,7 +499,7 @@
     {
       "kun": "2026-12-12",
       "obunachi": 18459,
-      "korish": 33469
+      "korish": 33500
     }
   ]
 }
