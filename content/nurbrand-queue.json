@@ -521,8 +521,19 @@
       "release": "nurbrand-2026-12",
       "fayl": "NurBrand2_v8.mp4",
       "izoh": "Yangilik — olimpiykalarimiz keldi! Nike brendidan, ko‘rishingiz mumkin, sifati juda ideal. Chunki 100% kashmir material.\n\nQora rangi — oldi plashovka qilib ishlangan. Trikosini ham qaranglar, qanaqa ideal chiqqan. Manjetsiz qilib ishlangan.\n\nOch jigarrang va to‘q ko‘k ranglari ham bor. Eng xaridorgir ranglarni olib kelib qo‘yganmiz.\n\n100% kashmir — yuvganda ham cho‘zilib ketmaydi, katushka ham bo‘lmaydi. Qoliplari zo‘r chiqqan. Bemalol dostavka qildiraverasizlar.\n\nNarxini ham zo‘r qilganmiz — 750 000 so‘mdan xarid qilishingiz mumkin. O‘zbekiston bo‘ylab dostavka xizmatimiz bor. Yoki kelib, kiyib ko‘rib xarid qilsangiz ham bo‘ladi.\n\nMo‘ljal — Qator-qator sport tovarlari. Lokatsiya: «Muqumiy 24-uy» deb yozsangiz chiqadi.\n\nSizlarni do‘konimizda kutib qolamiz. Sog‘-salomat bo‘linglar!",
-      "holat": "kutmoqda",
-      "story": "NurBrand2_v8.mp4"
+      "holat": "chiqdi",
+      "story": "NurBrand2_v8.mp4",
+      "natija": {
+        "vaqt": "2026-12-12T16:57+05:00",
+        "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"17882537076564782\", \"xato\": null}"
+      },
+      "media_id": "17882537076564782",
+      "story_natija": {
+        "vaqt": "2026-12-12T16:58+05:00",
+        "ok": true,
+        "id": "17961547326082158",
+        "chiqish": "natija: {\"ok\": true, \"id\": \"17961547326082158\", \"xato\": null}"
+      }
     },
     {
       "vaqt": "2026-12-13T16:56+05:00",
