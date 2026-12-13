@@ -158,9 +158,15 @@
       "release": "nexara-2026-12",
       "fayl": "v08_mibro-watch-fit.mp4",
       "izoh": "Do‘konimizdagi eng premium soat. Nimasi bilan premium? 👇\n\nMibro Watch Fit:\n1️⃣ Tasmasi po‘lat to‘rdan, qutida zapas tasma ham bor\n2️⃣ AMOLED ekran — qora rang chindan qora\n3️⃣ GPS ichida — yugurishga telefonsiz chiqasiz\n\nPremium funksiyalar sonida emas, har kuni taqib yuradigan narsaning sifatida.\n\n💰 Chegirmadagi narxi: 787 000 so‘m\n\nDo‘konga keling va taqib ko‘ring.\n\n📍 Manzil: Chilonzor 1-kvartal, 1 (mo‘ljal: Maxway)\n🕙 Har kuni 10:00–22:00\n📞 +998 97 120 01 00\n🚚 Butun O‘zbekiston bo‘ylab yetkazib beramiz\n\nHar bir mahsulotni oldingizda ochib, yoqib, tekshirib beramiz — hammasi ishlasa, shundan keyin to‘laysiz.",
-      "holat": "kutmoqda",
+      "holat": "chiqdi",
       "cover": "content/nexara/v08-cover.jpg",
-      "story": "v08_mibro-watch-fit.mp4"
+      "story": "v08_mibro-watch-fit.mp4",
+      "natija": {
+        "vaqt": "2026-12-13T20:00+05:00",
+        "ok": true,
+        "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"17922248829493618\", \"xato\": null}\n"
+      },
+      "media_id": "17922248829493618"
     },
     {
       "vaqt": "2026-12-14T20:00+05:00",
