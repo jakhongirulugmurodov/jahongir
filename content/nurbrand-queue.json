@@ -540,8 +540,19 @@
       "release": "nurbrand-2026-12",
       "fayl": "NurBrand2_v9.mp4",
       "izoh": "Hurmatli mijozlar, pol sapog so‘raganlarga yangi oyoq kiyimlarimiz keldi!\n\nKo‘rishinglar mumkin, ichi nachosli, tagligi kauchukdan ishlangan. Chiroyli bir rangli ranglarni olib kelib qo‘yganmiz. Narxlari ham zo‘r — 250 000 so‘mga xarid qilishingiz mumkin.\n\nQoliplari zo‘r. O‘lchamlari 39 dan 44 gacha.\n\nO‘zbekiston bo‘ylab dostavka xizmatimiz ishlayapti, bemalol dostavka qildiraverasizlar.\n\nSizlarni do‘konimizda kutib qolamiz. Sog‘-salomat bo‘linglar!",
-      "holat": "kutmoqda",
-      "story": "NurBrand2_v9.mp4"
+      "holat": "chiqdi",
+      "story": "NurBrand2_v9.mp4",
+      "natija": {
+        "vaqt": "2026-12-13T16:56+05:00",
+        "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"17954670348348472\", \"xato\": null}"
+      },
+      "media_id": "17954670348348472",
+      "story_natija": {
+        "vaqt": "2026-12-13T16:57+05:00",
+        "ok": true,
+        "id": "18140220605497920",
+        "chiqish": "natija: {\"ok\": true, \"id\": \"18140220605497920\", \"xato\": null}"
+      }
     },
     {
       "vaqt": "2026-12-14T16:56+05:00",
