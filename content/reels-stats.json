@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-12-13T04:53+00:00",
+  "yangilandi": "2026-12-13T05:53+00:00",
   "akkaunt": "ekspertgapirsin",
   "obunachi": 1783,
   "postlar": 48,
@@ -202,7 +202,7 @@
       "fayl": "21-video.mp4",
       "vaqt": "2026-10-26T15:23+05:00",
       "views": 12334,
-      "reach": 9849,
+      "reach": 9850,
       "likes": 278,
       "comments": 22,
       "saved": 102,
@@ -465,7 +465,7 @@
     "17901495087608384": {
       "fayl": "84-video.mp4",
       "vaqt": "2026-11-02T08:01+05:00",
-      "views": 166950,
+      "views": 166955,
       "reach": 121415,
       "likes": 8510,
       "comments": 174,
@@ -687,7 +687,7 @@
       "vaqt": "2026-11-06T09:31+05:00",
       "views": 10712,
       "reach": 9065,
-      "likes": 372,
+      "likes": 371,
       "comments": 30,
       "saved": 47,
       "shares": 186
@@ -705,7 +705,7 @@
     "18104548904548287": {
       "fayl": "88-video.mp4",
       "vaqt": "2026-11-06T22:26+05:00",
-      "views": 32184,
+      "views": 32185,
       "reach": 23808,
       "likes": 2281,
       "comments": 61,
@@ -755,12 +755,12 @@
     "18128141423315623": {
       "fayl": "89-video.mp4",
       "vaqt": "2026-11-07T16:18+05:00",
-      "views": 86009,
+      "views": 86016,
       "reach": 57798,
       "likes": 6931,
       "comments": 246,
       "saved": 659,
-      "shares": 2295
+      "shares": 2298
     },
     "17945295390383881": {
       "fayl": "52-video.mp4",
@@ -795,12 +795,12 @@
     "17936486793146900": {
       "fayl": "90-video.mp4",
       "vaqt": "2026-11-09T08:01+05:00",
-      "views": 63127,
+      "views": 63137,
       "reach": 40296,
       "likes": 3282,
       "comments": 133,
       "saved": 324,
-      "shares": 1540
+      "shares": 1543
     },
     "18062065691795989": {
       "fayl": "78-video.mp4",
@@ -1256,7 +1256,7 @@
       "fayl": "aziz9.mp4",
       "vaqt": "2026-11-21T10:42+05:00",
       "views": 680,
-      "reach": 537,
+      "reach": 538,
       "likes": 14,
       "comments": 28,
       "saved": 3,
@@ -1747,7 +1747,7 @@
     {
       "kun": "2026-12-13",
       "obunachi": 1783,
-      "korish": 739484
+      "korish": 739507
     }
   ]
 }
