@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-12-13T18:54+00:00",
+  "yangilandi": "2026-12-14T03:53+00:00",
   "akkaunt": "haya.perfum",
   "obunachi": 127,
   "postlar": 9,
@@ -203,6 +203,11 @@
     },
     {
       "kun": "2026-12-13",
+      "obunachi": 127,
+      "korish": 17809
+    },
+    {
+      "kun": "2026-12-14",
       "obunachi": 127,
       "korish": 17809
     }
