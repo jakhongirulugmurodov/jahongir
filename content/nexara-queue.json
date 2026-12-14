@@ -186,7 +186,12 @@
         "ok": true,
         "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"18116991224248099\", \"xato\": null}\n"
       },
-      "media_id": "18116991224248099"
+      "media_id": "18116991224248099",
+      "story_natija": {
+        "vaqt": "2026-12-14T20:02+05:00",
+        "ok": false,
+        "chiqish": "natija: {\"ok\": false, \"id\": null, \"xato\": \"An unexpected error has occurred. Please retry your request later.\"}\n"
+      }
     },
     {
       "vaqt": "2026-12-15T20:00+05:00",
