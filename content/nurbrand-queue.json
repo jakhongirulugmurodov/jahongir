@@ -578,8 +578,19 @@
       "release": "nurbrand-2026-12",
       "fayl": "NurBrand2_v11.mp4",
       "izoh": "Hurmatli mijozlarimiz, Skechers brendidan yangi oyoq kiyimlarimiz keldi!\n\nKo‘rishinglar mumkin, ichi termo qilib ishlangan. Qora rangda, usti umuman suv va qor o‘tkazmaydi. Oyoqda ham juda chiroyli turadi.\n\nTagligi 100% kauchuk — kiyganda juda qulay, yumshoq. O‘lchamlari 39 dan 44 gacha, 100% Xitoy fabrichniy. Juda chiroyli ranglarni olib kelib qo‘yganmiz.\n\nO‘zbekiston bo‘ylab dostavka xizmatimiz bor, bemalol dostavka qildiraverasizlar. Yoki do‘kondan kelib olib ketasizlar.\n\nSog‘-salomat bo‘linglar!",
-      "holat": "kutmoqda",
-      "story": "NurBrand2_v11.mp4"
+      "holat": "chiqdi",
+      "story": "NurBrand2_v11.mp4",
+      "natija": {
+        "vaqt": "2026-12-15T16:57+05:00",
+        "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"18142293061656961\", \"xato\": null}"
+      },
+      "media_id": "18142293061656961",
+      "story_natija": {
+        "vaqt": "2026-12-15T16:58+05:00",
+        "ok": true,
+        "id": "18142326214734860",
+        "chiqish": "natija: {\"ok\": true, \"id\": \"18142326214734860\", \"xato\": null}"
+      }
     },
     {
       "vaqt": "2026-12-16T16:57+05:00",
