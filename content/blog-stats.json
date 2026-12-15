@@ -1,5 +1,5 @@
 {
-  "yangilandi": "2026-12-14T19:05+00:00",
+  "yangilandi": "2026-12-15T03:54+00:00",
   "akkaunt": "jahongir.olmos",
   "obunachi": 12,
   "postlar": {
@@ -315,6 +315,10 @@
     },
     {
       "kun": "2026-12-14",
+      "obunachi": 12
+    },
+    {
+      "kun": "2026-12-15",
       "obunachi": 12
     }
   ]
