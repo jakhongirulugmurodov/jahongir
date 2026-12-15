@@ -198,9 +198,15 @@
       "release": "nexara-2026-12",
       "fayl": "v10_qaysi-biri-sizniki.mp4",
       "izoh": "Smart soatga 500–600 ming so‘m ajratdingizmi? Uchtasidan qaysi biri sizniki? 👇\n\n⌚ Green Lion Time — 538 000 so‘m\nMetall korpus, zaryadi uzoq yetadi.\n\n⌚ Green Lion Nexo — 559 000 so‘m\nEkrani katta va yorqinroq.\n\n⌚ Green Lion Communicate 46 — 578 000 so‘m\nEkrani eng silliq ishlaydi.\n\nTanlay olmasangiz, do‘konga keling — uchalasini ham qo‘lingizga taqib ko‘rasiz.\n\n📍 Manzil: Chilonzor 1-kvartal, 1 (mo‘ljal: Maxway)\n🕙 Har kuni 10:00–22:00\n📞 +998 97 120 01 00\n🚚 Butun O‘zbekiston bo‘ylab yetkazib beramiz\n\nHar bir mahsulotni oldingizda ochib, yoqib, tekshirib beramiz — hammasi ishlasa, shundan keyin to‘laysiz.",
-      "holat": "kutmoqda",
+      "holat": "chiqdi",
       "cover": "content/nexara/v10-cover.jpg",
-      "story": "v10_qaysi-biri-sizniki.mp4"
+      "story": "v10_qaysi-biri-sizniki.mp4",
+      "natija": {
+        "vaqt": "2026-12-15T20:00+05:00",
+        "ok": true,
+        "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"17923399830496054\", \"xato\": null}\n"
+      },
+      "media_id": "17923399830496054"
     },
     {
       "vaqt": "2026-12-16T20:00+05:00",
