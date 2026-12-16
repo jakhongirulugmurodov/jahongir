@@ -597,8 +597,19 @@
       "release": "nurbrand-2026-12",
       "fayl": "NurBrand2_v12.mp4",
       "izoh": "Hurmatli mijozlarimiz, 100% natural teridan barsovkalarimiz keldi!\n\nKo‘rishinglar mumkin, ichi nachosli bo‘ladi, ichi ham 100% natural teri. Tagligi 100% kauchuk. Qishda sovqotmaysiz, maza qilib kiyasiz — oyog‘ingizni issiq ushlaydi.\n\nBularning ham ichi nachosli. Bu qora rangi, to‘q ko‘k rangi ham juda chiroyli chiqqan. Klassik shimlar bilan ham, jinsi bilan ham juda chiroyli turadi. Buning ham tagligi 100% kauchuk.\n\nNarxlarini zo‘r qilib qo‘yganmiz. O‘lchamlari 39 dan 44 gacha. Narxiga kelsak, 320 000 so‘mga xarid qilishingiz mumkin.\n\nO‘zbekiston bo‘ylab dostavka xizmatimiz bor — bemalol foydalanib, xarid qilishingiz mumkin.\n\nSizlarni do‘konda kutib qolamiz. Sog‘-salomat bo‘linglar!",
-      "holat": "kutmoqda",
-      "story": "NurBrand2_v12.mp4"
+      "holat": "chiqdi",
+      "story": "NurBrand2_v12.mp4",
+      "natija": {
+        "vaqt": "2026-12-16T16:58+05:00",
+        "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"18154528459549141\", \"xato\": null}"
+      },
+      "media_id": "18154528459549141",
+      "story_natija": {
+        "vaqt": "2026-12-16T16:59+05:00",
+        "ok": true,
+        "id": "17915899983303158",
+        "chiqish": "natija: {\"ok\": true, \"id\": \"17915899983303158\", \"xato\": null}"
+      }
     },
     {
       "vaqt": "2026-12-17T16:57+05:00",
