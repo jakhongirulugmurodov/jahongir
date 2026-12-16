@@ -218,9 +218,15 @@
       "release": "nexara-2026-12",
       "fayl": "v11_tekshirib-keyin-tolaysiz.mp4",
       "izoh": "Bizdan mahsulotni yopiq qutida olib ketmaysiz 📦\n\nXarid qanday bo‘ladi:\n1️⃣ Qutini oldingizda ochamiz\n2️⃣ Tekshirib, sozlamalarigacha to‘g‘rilab beramiz\n3️⃣ Telefoningizga ulab beramiz\n4️⃣ Ko‘nglingiz xotirjam bo‘lgandan keyin to‘lov qilasiz\n\nUyga borib emas — shu yerda, o‘z ko‘zingiz bilan ko‘rasiz.\n\nKelaverasiz!\n\n📍 Manzil: Chilonzor 1-kvartal, 1 (mo‘ljal: Maxway)\n🕙 Har kuni 10:00–22:00\n📞 +998 97 120 01 00\n🚚 Butun O‘zbekiston bo‘ylab yetkazib beramiz\n\nHar bir mahsulotni oldingizda ochib, yoqib, tekshirib beramiz — hammasi ishlasa, shundan keyin to‘laysiz.",
-      "holat": "kutmoqda",
+      "holat": "chiqdi",
       "cover": "content/nexara/v11-cover.jpg",
-      "story": "v11_tekshirib-keyin-tolaysiz.mp4"
+      "story": "v11_tekshirib-keyin-tolaysiz.mp4",
+      "natija": {
+        "vaqt": "2026-12-16T20:00+05:00",
+        "ok": true,
+        "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"18117954284272784\", \"xato\": null}\n"
+      },
+      "media_id": "18117954284272784"
     },
     {
       "vaqt": "2026-12-17T20:00+05:00",
