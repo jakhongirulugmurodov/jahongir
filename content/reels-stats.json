@@ -1,7 +1,7 @@
 {
-  "yangilandi": "2026-12-18T17:42+00:00",
+  "yangilandi": "2026-12-18T17:53+00:00",
   "akkaunt": "ekspertgapirsin",
-  "obunachi": 1791,
+  "obunachi": 1790,
   "postlar": 48,
   "reels": {
     "18207621847322628": {
@@ -755,9 +755,9 @@
     "18128141423315623": {
       "fayl": "89-video.mp4",
       "vaqt": "2026-11-07T16:18+05:00",
-      "views": 87820,
+      "views": 87826,
       "reach": 59121,
-      "likes": 7051,
+      "likes": 7050,
       "comments": 252,
       "saved": 669,
       "shares": 2353
@@ -1771,8 +1771,8 @@
     },
     {
       "kun": "2026-12-18",
-      "obunachi": 1791,
-      "korish": 744246
+      "obunachi": 1790,
+      "korish": 744252
     }
   ]
 }
