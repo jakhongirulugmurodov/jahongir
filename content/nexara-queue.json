@@ -286,7 +286,12 @@
         "ok": true,
         "chiqish": "natija: {\"ok\": true, \"trial\": null, \"id\": \"18026352434980341\", \"xato\": null}\n"
       },
-      "media_id": "18026352434980341"
+      "media_id": "18026352434980341",
+      "story_natija": {
+        "vaqt": "2026-12-19T20:02+05:00",
+        "ok": true,
+        "chiqish": "natija: {\"ok\": true, \"id\": \"17999597040066157\", \"xato\": null}\n"
+      }
     },
     {
       "vaqt": "2026-12-10T22:35+05:00",
