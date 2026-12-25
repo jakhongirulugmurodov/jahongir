@@ -437,7 +437,7 @@
       "holat": "public",
       "sarlavha": "Otasidan shikoyat qilib kelgan 17 yoshli yigit. Ustoz uni bir joyga yubordi. #shorts",
       "cover": "2026-12-17T20:45+05:00",
-      "korish": 12,
+      "korish": 13,
       "layk": 0,
       "izoh_soni": 0
     },
@@ -528,7 +528,7 @@
       "holat": "public",
       "sarlavha": "Bolangiz sizga ochilishini xohlaysizmi? Unga tanlov bering. #shorts",
       "cover_xato": 3,
-      "korish": 6,
+      "korish": 5,
       "layk": 0,
       "izoh_soni": 0
     },
@@ -540,8 +540,11 @@
       "vaqt": "2026-12-25T20:45+05:00",
       "holat": "public",
       "sarlavha": "70 davlatda ishlashga yaraydigan diplom. Va u tashlab ketilgan. #shorts",
-      "cover_xato": 3
+      "cover_xato": 3,
+      "korish": 0,
+      "layk": 0,
+      "izoh_soni": 0
     }
   },
-  "stat_vaqt": "2026-12-25T20:40+05:00"
+  "stat_vaqt": "2026-12-25T21:40+05:00"
 }
