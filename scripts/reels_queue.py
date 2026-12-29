@@ -88,6 +88,7 @@ def joyla(x):
     url = f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'jakhongirulugmurodov/jahongir')}/releases/download/{x['release']}/{x['fayl']}"
     open("/tmp/reel/cap.txt", "w").write(x["izoh"])
     env = {**os.environ, "IG_USER_TAGS": ",".join(x.get("teglar", [])), "IG_COLLABS": ",".join(x.get("collab", [])), "IG_TRIAL": x.get("trial", "")}  # "teglar": ["hasankhoja"], "collab": ["mohirustoz"]
+    if x.get("cover"): env["IG_COVER_URL"] = f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', 'jakhongirulugmurodov/jahongir')}/main/{x['cover']}"  # 30-12: Jahongir bergan muqova
     r = subprocess.run(["python3", "scripts/ig_reel.py", url, "/tmp/reel/cap.txt"], capture_output=True, text=True, env=env)
     print(r.stdout.strip(), r.stderr.strip()[-300:])
     x["holat"] = "chiqdi" if r.returncode == 0 else "xato"
