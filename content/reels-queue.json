@@ -2520,8 +2520,8 @@
     "rejim": "jadval",
     "zaxira": 4,
     "kuniga": 1,
-    "kun": "2026-12-30",
-    "oldingi": 0,
-    "yangilandi": "2026-12-30T23:59+05:00"
+    "kun": "2026-12-31",
+    "oldingi": 1,
+    "yangilandi": "2026-12-31T00:00+05:00"
   }
 }
