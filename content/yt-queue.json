@@ -502,7 +502,7 @@
       "holat": "public",
       "sarlavha": "Tasavvur qiling: sizni bir hafta kamerada kuzatishadi #shorts",
       "cover_xato": 3,
-      "korish": 42,
+      "korish": 43,
       "layk": 1,
       "izoh_soni": 0
     },
@@ -606,7 +606,7 @@
       "holat": "public",
       "sarlavha": "Bolangiz qo‘lidan telefonni tortib olishdan oldin o‘zingizga bitta savol bering. #shorts",
       "cover_xato": 3,
-      "korish": 11,
+      "korish": 12,
       "layk": 1,
       "izoh_soni": 4
     },
@@ -618,8 +618,11 @@
       "vaqt": "2026-12-31T20:45+05:00",
       "holat": "public",
       "sarlavha": "Ustoz o‘quvchilar oldida «kalla qo‘yib qo‘ymasligi» uchun bitta minimum bor. #shorts",
-      "cover_xato": 3
+      "cover_xato": 3,
+      "korish": 0,
+      "layk": 0,
+      "izoh_soni": 0
     }
   },
-  "stat_vaqt": "2026-12-31T19:48+05:00"
+  "stat_vaqt": "2026-12-31T20:48+05:00"
 }
