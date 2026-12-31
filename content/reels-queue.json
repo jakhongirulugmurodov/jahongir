@@ -2488,8 +2488,12 @@
       "release": "reels-2026-12",
       "fayl": "eg-r2.mp4",
       "izoh": "Bozordagi oddiy sotuvchi oyiga 15 million topadi. Savdosi yurishsa — 20 million.\nUnga diplom ham, «zamonaviy kasb» ham qiziq emas: uning prioriteti — oilasining ro‘zg‘ori.\n\nIT mentor Abdulloh Abdug‘afforov prioritetlar keyin o‘zgarib qolishi haqida gapirdi.\n\nSizning prioritetingiz nima: pulmi yoki o‘sish? Izohda yozing 👇\n\nTo‘liq suhbat «Ekspert gapirsin» YouTube kanalida.\n\n#EkspertGapirsin #kasbtanlash #prioritet #daromad #podkast",
-      "holat": "kutmoqda",
-      "cover": "content/ekspert-cover/eg-r2.jpg"
+      "holat": "xato",
+      "cover": "content/ekspert-cover/eg-r2.jpg",
+      "natija": {
+        "vaqt": "2026-12-31T20:30+05:00",
+        "chiqish": "akkaunt topilmadi (token?)"
+      }
     },
     {
       "vaqt": "2027-01-01T20:30+05:00",
@@ -2522,6 +2526,6 @@
     "kuniga": 1,
     "kun": "2026-12-31",
     "oldingi": 1,
-    "yangilandi": "2026-12-31T20:29+05:00"
+    "yangilandi": "2026-12-31T20:30+05:00"
   }
 }
