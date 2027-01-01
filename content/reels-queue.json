@@ -2476,10 +2476,14 @@
       "release": "reels-2026-12",
       "fayl": "eg-r1.mp4",
       "izoh": "Davlat universitetiga kirish — qiyin, o‘qish — oson. Xususiyda esa aksincha: kirish oson, bitirish qiyin.\n\nPodkast mehmonimiz nega bir paytlar o‘qimaslik qarorini qilganini ochiq aytib berdi.\n\nSiz qaysi birini tanlardingiz: kirish qiyinini yoki bitirish qiyinini? Izohda yozing 👇\n\nTo‘liq suhbat «Ekspert gapirsin» YouTube kanalida.\n\n#EkspertGapirsin #universitet #oliytalim #talaba #podkast",
-      "holat": "kutmoqda",
+      "holat": "xato",
       "cover": "content/ekspert-cover/eg-r1.jpg",
       "oldingi_xato": {
         "vaqt": "2026-12-30T20:30+05:00",
+        "chiqish": "akkaunt topilmadi (token?)"
+      },
+      "natija": {
+        "vaqt": "2027-01-01T20:30+05:00",
         "chiqish": "akkaunt topilmadi (token?)"
       }
     },
@@ -2526,6 +2530,6 @@
     "kuniga": 1,
     "kun": "2027-01-01",
     "oldingi": 1,
-    "yangilandi": "2027-01-01T20:29+05:00"
+    "yangilandi": "2027-01-01T20:30+05:00"
   }
 }
